@@ -25678,5 +25678,373 @@
     "from": "14.12.2026",
     "to": "09.12.2026",
     "at": "2026-12-09T18:54:11.162748+00:00"
+  },
+  {
+    "lws": "LWS-71530",
+    "field": "status",
+    "label": "Status",
+    "from": "Beendet",
+    "to": "Veröffentlicht",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-71530",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 309.25,
+    "to": 628.13,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-88137",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "02.12.2026",
+    "to": "08.12.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-88137",
+    "field": "start",
+    "label": "Ausführungsbeginn",
+    "from": "02.12.2026",
+    "to": "09.09.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-89351",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "12.11.2026",
+    "to": "21.10.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-89351",
+    "field": "status",
+    "label": "Status",
+    "from": "Veröffentlicht",
+    "to": "Vollständig abgeschlossen",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-89751",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "29.10.2026",
+    "to": "12.01.2027",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-89751",
+    "field": "baustopp",
+    "label": "Baustopp",
+    "from": true,
+    "to": false,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90090",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "27.11.2026",
+    "to": "17.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90330",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "16.11.2026",
+    "to": "02.10.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90330",
+    "field": "start",
+    "label": "Ausführungsbeginn",
+    "from": "07.10.2026",
+    "to": "01.10.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90574",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "15.01.2027",
+    "to": "11.12.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-85311",
+    "field": "start",
+    "label": "Ausführungsbeginn",
+    "from": "01.07.2026",
+    "to": "03.08.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90667",
+    "field": "status",
+    "label": "Status",
+    "from": "Veröffentlicht",
+    "to": "Vollständig abgeschlossen",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90858",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 24821.44,
+    "to": 24428.44,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90584",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 1683.48,
+    "to": 3243.46,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91189",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "29.12.2026",
+    "to": "08.01.2027",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91191",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "29.12.2026",
+    "to": "07.01.2027",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91192",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "30.11.2026",
+    "to": "27.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91192",
+    "field": "start",
+    "label": "Ausführungsbeginn",
+    "from": "03.11.2026",
+    "to": "02.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91192",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 26628.19,
+    "to": 26796.3,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91338",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "02.12.2026",
+    "to": "01.12.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91604",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "29.12.2026",
+    "to": "04.01.2027",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91872",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 6168.65,
+    "to": 6043.3,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91866",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 9523.65,
+    "to": 10231.02,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-91945",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "31.12.2026",
+    "to": "07.01.2027",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-92078",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 6754.83,
+    "to": 7372.56,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-92071",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "26.11.2026",
+    "to": "01.12.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-92071",
+    "field": "start",
+    "label": "Ausführungsbeginn",
+    "from": "26.11.2026",
+    "to": "01.12.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-92192",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "26.11.2026",
+    "to": "25.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-90890",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "04.12.2026",
+    "to": "11.12.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-92205",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "29.12.2026",
+    "to": "07.01.2027",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-92520",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 191.74,
+    "to": 258.36,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93235",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "27.11.2026",
+    "to": "23.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93310",
+    "field": "start",
+    "label": "Ausführungsbeginn",
+    "from": "20.11.2026",
+    "to": "18.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93310",
+    "field": "status",
+    "label": "Status",
+    "from": "Veröffentlicht",
+    "to": "Vollständig abgeschlossen",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93405",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "09.12.2026",
+    "to": "30.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93623",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 10130.95,
+    "to": 11791.13,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93760",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "17.12.2026",
+    "to": "03.12.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93760",
+    "field": "start",
+    "label": "Ausführungsbeginn",
+    "from": "26.11.2026",
+    "to": "30.11.2026",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93639",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 21877.2,
+    "to": 21562.61,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93757",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 10300.56,
+    "to": 10095.04,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93758",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 6642.08,
+    "to": 7026.44,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-93867",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 26595.6,
+    "to": 26617.41,
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-94342",
+    "field": "ende",
+    "label": "Fertigstellung",
+    "from": "22.12.2026",
+    "to": "05.01.2027",
+    "at": "2026-12-10T20:49:37.587449+00:00"
+  },
+  {
+    "lws": "LWS-94207",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 281.05,
+    "to": 344.32,
+    "at": "2026-12-10T20:49:37.587449+00:00"
   }
 ]
