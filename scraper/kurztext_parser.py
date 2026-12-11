@@ -12,7 +12,7 @@ RE_MAIN = re.compile(
     r"(?:\s{2,}(-?[\d.]+,\d+)\s+(\S+)\s+(-?[\d.]+,\d+)\s*€\s+(-?[\d.]+,\d+)\s*€)?\s*$")
 STATI = ("abgerechnet", "angenommen", "storniert", "AG storniert", "abgeschlossen", "beauftragt",
          "offen", "erledigt", "Nachtrag abgelehnt", "abgelehnt", "in Prüfung", "neu", "Nachtrag")
-RE_STATUS = re.compile(r"^\s{0,24}(" + "|".join(sorted(map(re.escape, STATI), key=len, reverse=True)) + r")\b\s*(.*)$")
+RE_STATUS = re.compile(r"^\s{0,60}(" + "|".join(sorted(map(re.escape, STATI), key=len, reverse=True)) + r")\b\s*(.*)$")
 RE_GEWERK = re.compile(r"^([A-Za-zÄÖÜäöüß/ \-]+?)\s*\(i\)\s+(\d{2}\.\d{2}\.\d{4})\s*-\s*(\d{2}\.\d{2}\.\d{4})")
 BEREICHE = ("Wohnung", "Bad", "Küche", "Kuche", "Kueche", "Wohnzimmer", "Schlafzimmer", "Kinderzimmer",
             "Eingangsflur", "Flur", "Diele", "Balkon", "Abstellraum", "WC", "Gäste-WC", "Mieterkeller",
