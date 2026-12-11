@@ -1,0 +1,876 @@
+{
+ "updatedAt": "2026-12-11T12:59:37.654268+00:00",
+ "checked": 179,
+ "failed": 0,
+ "items": {
+  "LWS-71530": {
+   "lws": "LWS-71530",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Schlochauer Straße 16, 29313 Hambühren",
+   "lage": "2. Obergeschoss links\nBaujahr:1961\nBewohnt seit: 01.10.2017",
+   "bauleiter": "Andreas Brunke",
+   "start": "13.11.2025",
+   "ende": "21.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=iCEbok%2BTgnph%2FZSaKoIgH085ZnFtZ3k1TkxqV1BzQ0xSQ3dCZXJRWWFteXNoM2NDQlpaK3JVaUhFMXdaY2xESGkvSjlrWGQ2aHRGZlR6UWQ%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "-"
+    }
+   ],
+   "asbest_termin": null,
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-81616": {
+   "lws": "LWS-81616",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Sollingstraße 4, 37081 Göttingen",
+   "lage": "1. Obergeschoss rechts",
+   "bauleiter": "Andreas Brunke",
+   "start": "31.03.2026",
+   "ende": "28.04.2026",
+   "status": "Veröffentlicht",
+   "baustopp": true,
+   "leo_url": "https://leo-pro.de/index.php?q=1QrfvwCIZu8L8Tuk%2BNTqgDRNaEhjaDZ3Z0RVdWlSWmhMc054Q0JkVFY0OWlWalZDOVRlVXc3VzAwRlNtSm1nZEpwb2FxMUpvMkNORWJ2eGI%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "31.03.2026 - 01.04.2026"
+    }
+   ],
+   "asbest_termin": "31.03.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-86594": {
+   "lws": "LWS-86594",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Leuschnerstraße 62, 30457 Hannover",
+   "lage": "Erdgeschoss links",
+   "bauleiter": "Frank Schmidtmann",
+   "start": "06.08.2026",
+   "ende": "09.10.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=eZW6hhAVfm6cJCRMYu3nJ09SM2psZk5sZVRHbnRhRWd6cUxnOTVZaXNqZlNhY0h0Q2ovZTBqSmh4WlFrMEdIQ2Z3bU1vdWQrQjZ1WXBnKzg%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "-"
+    }
+   ],
+   "asbest_termin": null,
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-88845": {
+   "lws": "LWS-88845",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Elsterstraße 1, 38120 Braunschweig",
+   "lage": "7. Obergeschoss links",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "19.10.2026",
+   "ende": "26.11.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=k5E%2Bcm3AqaR8QTnJN2wGjlJGS3ZJREpHRXZXYmUxVUNEUlU5eWZSajd3WnhHdmIvWU5JVTJxQnJJdTJYR0IyY2sxQlA5dENPaXh1QjdQcis%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "-"
+    }
+   ],
+   "asbest_termin": null,
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-89751": {
+   "lws": "LWS-89751",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Lortzingstr. 27, 29223 Celle",
+   "lage": "Erdgeschoss links",
+   "bauleiter": "Andreas Brunke",
+   "start": "01.10.2026",
+   "ende": "12.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=QzGlHAir%2FtsmgtGhRLnUnUh5cndrUlo1Yi96QWZxcEFpNFFkcld2SGJZUUdSRWQyTFZ4ZG1IY3BEOWVybG9INmNaU09DVXFyZXdkSEJmLzg%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "-"
+    }
+   ],
+   "asbest_termin": null,
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-90027": {
+   "lws": "LWS-90027",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Travestraße 5, 38120 Braunschweig",
+   "lage": "2. Obergeschoss rechts",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "30.10.2026",
+   "ende": "09.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=1YCm1zSZp9kuDyLqXcjFITdsVVNBQ042RStwZjN1Y1dFL0wxTTdja1hJUmFrM0YxTVNlOWZ3MzFtRENHb0ZHcGhuRXMrd2VBMUN2ZndqQVc%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "30.10.2026 - 30.10.2026"
+    }
+   ],
+   "asbest_termin": "30.10.2026",
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-90856": {
+   "lws": "LWS-90856",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Süntelweg 11, 37081 Göttingen",
+   "lage": "3. Obergeschoss rechts",
+   "bauleiter": "Andreas Brunke",
+   "start": "10.11.2026",
+   "ende": "30.11.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=pwPLupXaYAFW8FNMnXY823piTjRsL0I2WVNnajVYNW9xZnZZT1J1ZFVIelgrSHBJb1o4TXFuNmJBZk5jTFNNdUplNklBZGJLS3o0aWN6cnk%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "30.10.2026 - 02.11.2026"
+    },
+    {
+     "gewerk": "Asbest",
+     "wert": "-"
+    }
+   ],
+   "asbest_termin": "30.10.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-90858": {
+   "lws": "LWS-90858",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Hermann-Löns-Straße 41, 38448 Wolfsburg",
+   "lage": "Erdgeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "03.11.2026",
+   "ende": "11.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=Xq92pRjAGMUOB4TRFrV3VmNlTzZmRGVURlBiSDJhYmc2UTQxL3A5QjhYVDBIMWdtWlNDMldaemRLU2orUTB0Wm1YVC9meEQwQlB5ZzJ2WTY%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "02.11.2026 - 03.11.2026"
+    }
+   ],
+   "asbest_termin": "02.11.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91092": {
+   "lws": "LWS-91092",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Thorner Weg 19, 38448 Wolfsburg",
+   "lage": "Erdgeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "01.12.2026",
+   "ende": "29.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=AUKSiMEU%2FvC4rLFxChWizE8zSExrSmRRUEFPZnpTellQV25pZHB6bStkZ1ZvdFd0QWM4VURzVFJ0M3lLZEsyODhwYmF6aXErMjd5T1R1NFg%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.12.2026 - 02.12.2026"
+    }
+   ],
+   "asbest_termin": "01.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91189": {
+   "lws": "LWS-91189",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Beckstr. 13, 29223 Celle",
+   "lage": "Erdgeschoss links",
+   "bauleiter": "Andreas Brunke",
+   "start": "01.12.2026",
+   "ende": "08.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=gc%2F0PMkjOIMLKAbtqj4B%2FTNwOENKN2JNMndwMmJCaDNFSmZ1TFJUdGdVcHprZVc2ZDRSVDVJcTRxSU1IK2VPbXJTaFZZcTVndVMvSDdwZVo%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.12.2026 - 03.12.2026"
+    }
+   ],
+   "asbest_termin": "01.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91191": {
+   "lws": "LWS-91191",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Stettiner Straße 8, 38448 Wolfsburg",
+   "lage": "1. Obergeschoss links",
+   "bauleiter": "Roman Bartsch",
+   "start": "01.12.2026",
+   "ende": "07.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=6nRrwk6AjQRvk4Qw%2FkboP3lsbE13U245M2x5KzNUMGpwVWVLU3N2UCs0N2xrMFU2d0d3OXZNL2VMd0k3MHVZNE96NTdtSVZlK3puRUQ4SG8%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.12.2026 - 02.12.2026"
+    }
+   ],
+   "asbest_termin": "01.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91192": {
+   "lws": "LWS-91192",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Über dem Wechsel 20, 38448 Wolfsburg",
+   "lage": "2. Obergeschoss links",
+   "bauleiter": "Roman Bartsch",
+   "start": "02.11.2026",
+   "ende": "27.11.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=VThxxyu1dptNi2DPp4h%2FGVV1UW4yWUJnYkNBT0hzY0dCdFFDZVh6RlA1QUppemYvc0lMQ1MxTVRSdjcrQTRyNnVFVjRrQlhlWWp0R1BXeXI%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "02.11.2026 - 03.11.2026"
+    }
+   ],
+   "asbest_termin": "02.11.2026",
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91377": {
+   "lws": "LWS-91377",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Eiderstraße 18, 38120 Braunschweig",
+   "lage": "3. Obergeschoss links",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "02.11.2026",
+   "ende": "04.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=JkkAC1thrA%2BRHhvgCzg%2Fb1NUZm5UZVpwamo0aS9vWGM2d1haajZicmNzeks3MjVvRjFZRzFhWkVwOTNiMjBKU013R0l5S2p1eFR3VjdEajM%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "02.11.2026 - 03.11.2026"
+    }
+   ],
+   "asbest_termin": "02.11.2026",
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91386": {
+   "lws": "LWS-91386",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Emsstraße 14, 38120 Braunschweig",
+   "lage": "3. Obergeschoss rechts",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "03.12.2026",
+   "ende": "29.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=A3CN6J9F5JZ6prw9Jf9AbzBDRW9zZGNob1lCU0VJeERkMEZVaFFJdDE5ZnNVampaK2FZSlNHTUw3azRGWmVnL0UxMlNpayt4WW9hRDNmZ3U%3D",
+   "termine": [],
+   "asbest_termin": null,
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91542": {
+   "lws": "LWS-91542",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Sollingstraße 4e, 37081 Göttingen",
+   "lage": "1. Obergeschoss rechts",
+   "bauleiter": "Andreas Brunke",
+   "start": "17.12.2026",
+   "ende": "14.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=g28mQhXw1q3%2FQ4cf6dB9%2BXhQWTRxYzhkK1d1OCs3cTU0UENIcWZrYmc4R1FpSXQzMUhybkhSZFRQazFaS0hLMGViVG9UQ3RRalRiZWdqNXA%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "17.12.2026 - 19.12.2026"
+    }
+   ],
+   "asbest_termin": "17.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91604": {
+   "lws": "LWS-91604",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Eiderstraße 20, 38120 Braunschweig",
+   "lage": "6. Obergeschoss links",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "01.12.2026",
+   "ende": "04.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=FralVG9HH83ys9943ijbL1BlQXNZTjlZK1pmdzBlNzhsaXU2VWFzNjIweUdvMTVyWS9zQzBRdG0wTzZ5dmt0Q21zT0pzWkx1V3pnZ3FFelE%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.12.2026 - 02.12.2026"
+    }
+   ],
+   "asbest_termin": "01.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91866": {
+   "lws": "LWS-91866",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Wilhelm-Busch-Straße 6, 38448 Wolfsburg",
+   "lage": "2. Obergeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "04.12.2026",
+   "ende": "22.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=ncuPveAnf07GneZtqcjX10MvODlTQVFsNVhHVmpUbjFoT3RLaUxSTTRvYm95ZHdkVG55dCthcUh0aHhyMFhZaEFxZHVhN3BaZENyU3NyWWg%3D",
+   "termine": [],
+   "asbest_termin": null,
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91944": {
+   "lws": "LWS-91944",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Lüneburger Ring 4, 38448 Wolfsburg",
+   "lage": "2. Obergeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "02.11.2026",
+   "ende": "30.11.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=JE7P%2FYfb43FODP34JO2KCGJ4dnp5U2tEUHZKRFllVG05MXpPeGUwZVJsRnRaNUVFMlk4SGQwTUNPRFNtbks3Y3NqTU1RQXdHNUViaFlpaFc%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "02.11.2026 - 03.11.2026"
+    }
+   ],
+   "asbest_termin": "02.11.2026",
+   "offen_in_leo": [],
+   "asbest_offen": false,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91945": {
+   "lws": "LWS-91945",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Hermann-Löns-Straße 7, 38448 Wolfsburg",
+   "lage": "2. Obergeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "10.12.2026",
+   "ende": "07.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=Vyy0AOrJNwA6jOG7dDSI%2FVRJK2JTd0Z3aVpTT1NMZ0YyS3FZMjI2SnJUQ3RWelNlc1JIeHUrcTNQSnpPUCs3eTJ6RDFRT0YvT0V3SERocFQ%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "02.12.2026 - 03.12.2026"
+    },
+    {
+     "gewerk": "Asbest",
+     "wert": "02.12.2026 - 03.12.2026"
+    }
+   ],
+   "asbest_termin": "02.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-91946": {
+   "lws": "LWS-91946",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Mühlenweg 10, 38448 Wolfsburg",
+   "lage": "6. Obergeschoss links",
+   "bauleiter": "Roman Bartsch",
+   "start": "02.02.2027",
+   "ende": "01.03.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=ZzoJcM1J0lMJpOoDB9oa%2FG1UTklxSVlGdnRFOFR3VlFFYmtxbkFHeVN1YjFKNVJPaUdETEFPUVdmYzdDNWFXSk8vMzRXK0o0RStLQno2Rno%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "02.12.2026 - 03.12.2026"
+    }
+   ],
+   "asbest_termin": "02.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-92205": {
+   "lws": "LWS-92205",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Bromer Straße 1, 38448 Wolfsburg",
+   "lage": "2. Obergeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "01.12.2026",
+   "ende": "07.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=jyLasGEE6O2Hl6D8IkS2gDdZL3NWWS9JUTVQQ3A4V3BQajhBd3A0bFMxMi9RLzh1cEFpdFlYd24rNnRDamkzYldFV2pteDVWcy9tWTlydVU%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.12.2026 - 02.12.2026"
+    }
+   ],
+   "asbest_termin": "01.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-92843": {
+   "lws": "LWS-92843",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Elsterstraße 1, 38120 Braunschweig",
+   "lage": "4. Obergeschoss rechts",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "04.01.2027",
+   "ende": "28.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=v5DJV%2BAw6O4Q7rEp29uL62pqWUcrNW1zUkl1bEUya2J0eVZ2Vy8vcEViM2JtandDcWFOdFBNeFZTNkgvZlZhZVkvR21PSXJLd1VNaUYwdUo%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "04.01.2027 - 05.01.2027"
+    }
+   ],
+   "asbest_termin": "04.01.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-92742": {
+   "lws": "LWS-92742",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Über dem Wechsel 3, 38448 Wolfsburg",
+   "lage": "Erdgeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "04.01.2027",
+   "ende": "01.02.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=ObooPF1bszgwaNWqtf7CV3JkNEVZaEpTckJsVGtuY0FkSEkwVHhsRW9ZVmxIQWIvNkpCRDBLb1lkUjUzL25rTFdCQUpYMWMyeW5yK09OTHM%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "04.01.2027 - 05.01.2027"
+    }
+   ],
+   "asbest_termin": "04.01.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93530": {
+   "lws": "LWS-93530",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "St.-Heinrich-Straße 37, 37081 Göttingen",
+   "lage": "6. Obergeschoss links",
+   "bauleiter": "Andreas Brunke",
+   "start": "24.11.2026",
+   "ende": "18.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=kJhjLZXN%2Bc7iFPgQhj5uRnBOZFdsWFNIQlo2WmRicUliWFB3cXdYekJwV3VmQXVzcThlam9MVEdtb09YVnNxUHYvdkRiUmN3M3U3UTZtZUo%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "24.11.2026 - 25.11.2026"
+    }
+   ],
+   "asbest_termin": "24.11.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93528": {
+   "lws": "LWS-93528",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Wilhelm-Busch-Straße 3, 38448 Wolfsburg",
+   "lage": "4. Obergeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "06.01.2027",
+   "ende": "09.02.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=RWqS5iPlj%2BQniF6FZHCcG2FWYW5KS1ZWSS91cWp1a3grN2V2OUY2aWZkeFNZc040dFA5dkFZRHFFSUJXcnpucTBtZXorTlJMQmNGMjN2OUc%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.02.2027 - 02.02.2027"
+    },
+    {
+     "gewerk": "Asbest",
+     "wert": "-"
+    },
+    {
+     "gewerk": "Asbest",
+     "wert": "-"
+    }
+   ],
+   "asbest_termin": "01.02.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93764": {
+   "lws": "LWS-93764",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Süntelweg 9, 37081 Göttingen",
+   "lage": "2. Obergeschoss links",
+   "bauleiter": "Andreas Brunke",
+   "start": "01.02.2027",
+   "ende": "26.02.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=w4alZROXlWz8TbklrSQjSEIvdXhLN0V5SnNyVHlSV2hCRVFkUE9HVzhVakpVcnFrSUlYRmVJNmhocnh5YzdZZDB4ekdEcUtUSVovMjA3YkE%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.02.2027 - 02.02.2027"
+    }
+   ],
+   "asbest_termin": "01.02.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93881": {
+   "lws": "LWS-93881",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Emsstraße 14, 38120 Braunschweig",
+   "lage": "9. Obergeschoss links",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "29.01.2027",
+   "ende": "12.02.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=Vmz8QRcaeEYrUpzRbqzfjmNiZEJIb3RlQUVSNStUVG5oS09DNS9hTFk4RWxLYW44eEJYQUVhUmQ4T3R2anFjQzVLd3BWdG9oTVE3ek9IaHY%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "29.01.2027 - 29.01.2027"
+    }
+   ],
+   "asbest_termin": "29.01.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93966": {
+   "lws": "LWS-93966",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Potsdamer Weg 13, 38448 Wolfsburg",
+   "lage": "Erdgeschoss rechts",
+   "bauleiter": "Roman Bartsch",
+   "start": "01.02.2027",
+   "ende": "01.03.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=uIZK6caG4DVPvA2ZD9d4%2BExOUGtvZ0NCcU11RU96S3k2KzBKblBSUXE4OFk5NkYyUE1PMUZqVklPbVAvV3QycUt4emVLVkp0SkUxR0tlS3M%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.02.2027 - 02.02.2027"
+    }
+   ],
+   "asbest_termin": "01.02.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93965": {
+   "lws": "LWS-93965",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Witzlebenstr. 67, 29223 Celle",
+   "lage": "2. Obergeschoss links",
+   "bauleiter": "Andreas Brunke",
+   "start": "01.02.2027",
+   "ende": "01.03.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=EvDbTOtPaM3%2Fr%2BUZmVAnJWNtd0lzbHZhcWRyZ3JWQVpEMlF6L1lCWksyTmJXcTlOWjZ1dE9tZG1tM01rY3lzUHhyTHZPTlROZVVWN1ZwQ2o%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.02.2027 - 02.02.2027"
+    }
+   ],
+   "asbest_termin": "01.02.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93969": {
+   "lws": "LWS-93969",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Oderstraße 59, 26388 Wilhelmshaven",
+   "lage": "1. Obergeschoss rechts",
+   "bauleiter": "Thorben Werner",
+   "start": "07.12.2026",
+   "ende": "08.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=ch6%2BbWvXyouWh9XbZGT3mFNhTXZ2Nkw2dDNCbUYwMFFnM3lEZUl6ZVhvd21yOXlpMDJnVzlkNWgxaWJFdmluMi92SEZhZ0ozcXd6ZUJnVnQ%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "02.12.2026 - 02.12.2026"
+    }
+   ],
+   "asbest_termin": "02.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-94458": {
+   "lws": "LWS-94458",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Eiderstraße 32, 38120 Braunschweig",
+   "lage": "1. Obergeschoss links",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "01.03.2027",
+   "ende": "23.03.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=tNGnz1%2BfHLtxmzb6hhTL92MwejZqSFVBZ3JXRXBaUEZ4cXdIOGtrbGY3dnZDMVYrTXlnOHhpdUp3UTZVVDl6Qnd2ZXkxMVdqM20yMEI4SGI%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "01.03.2027 - 02.03.2027"
+    }
+   ],
+   "asbest_termin": "01.03.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-94380": {
+   "lws": "LWS-94380",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Wiesenstraße 45, 26603 Aurich",
+   "lage": "Erdgeschoss rechts",
+   "bauleiter": "Andrea Frahm",
+   "start": "09.12.2026",
+   "ende": "29.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=A%2FOvpeQH1LRCz546qjn9gnh2cGV5OWNUOE9kSlRHa2JQbEVZYjBmTGtUMnZFK0x0TXFzTGxORFJCcVRmbXR2K3FvUkFlMmhKREVNWGJYNUw%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "22.01.2027 - 22.01.2027"
+    }
+   ],
+   "asbest_termin": "22.01.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-93979": {
+   "lws": "LWS-93979",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Wiesenstraße 12, 26603 Aurich",
+   "lage": "1. Obergeschoss links",
+   "bauleiter": "Andrea Frahm",
+   "start": "14.12.2026",
+   "ende": "22.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=wIuf7ZhQS%2B8LVt8Ne682rkZZWXZzaHhFVER0SjMyVGNGRXdsY3VlT0d1UkFVWFh5SllPeHRmWTdGN2VsUmhRQVFjK1NKa0c0SmRLYjVxbjE%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "19.01.2027 - 20.01.2027"
+    }
+   ],
+   "asbest_termin": "19.01.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-94748": {
+   "lws": "LWS-94748",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Allensteinweg 16, 26388 Wilhelmshaven",
+   "lage": "1. Obergeschoss rechts",
+   "bauleiter": "Andre Sudholz",
+   "start": "21.12.2026",
+   "ende": "27.01.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=MSnJ2ghrHYElUUF2dFTL%2FVdqbG9GeXR1cmRTbllxQ2ZvMFNNdldiY1JOV0pJemdwakpzTVA2OEs4MkZKVnVIK0xoK3FscnlLamx2Q085Uk0%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "24.12.2026 - 24.12.2026"
+    },
+    {
+     "gewerk": "Asbest",
+     "wert": "24.12.2026 - 24.12.2026"
+    }
+   ],
+   "asbest_termin": "24.12.2026",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  },
+  "LWS-94750": {
+   "lws": "LWS-94750",
+   "first_seen": "2026-12-11T12:59:37.654268+00:00",
+   "address": "Eiderstraße 21, 38120 Braunschweig",
+   "lage": "1. Obergeschoss Mitte",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "26.02.2027",
+   "ende": "18.03.2027",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=wh4mKVtrkSm3I7XJsqL5Oy9nZEtNSlhURFNWVDByTFhPWTlnKzRybkJ2Tm9obTJwV2s5OGgzZW1xUmNnQWdqNEU4QTVSREtSazloanFKb0o%3D",
+   "termine": [
+    {
+     "gewerk": "Asbest",
+     "wert": "26.02.2027 - 26.02.2027"
+    }
+   ],
+   "asbest_termin": "26.02.2027",
+   "offen_in_leo": [
+    "Asbest"
+   ],
+   "asbest_offen": true,
+   "in_leo_active": true,
+   "last_seen": "2026-12-11T12:59:37.654268+00:00"
+  }
+ }
+}
