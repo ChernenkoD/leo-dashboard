@@ -191,7 +191,7 @@ def main():
             # Positionen mit Preisen — höchstens einmal pro ~20 h je Objekt
             last = it.get("positionen_at")
             stale = True
-            if last:
+            if last and not any(p.get("status") is None for p in it.get("positionen") or []):
                 try:
                     stale = datetime.fromisoformat(last) < datetime.now(timezone.utc) - POS_MAX_AGE
                 except Exception:
