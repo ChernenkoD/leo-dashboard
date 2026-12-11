@@ -17,12 +17,15 @@ import html as htmlmod
 import json
 import os
 import re
+import subprocess
 import sys
-from datetime import datetime, timezone
+import tempfile
+from datetime import datetime, timedelta, timezone
 
 from playwright.sync_api import sync_playwright
 
 from scrape import BASE, STORAGE_STATE, auto_login, is_logged_out
+import kurztext_parser
 
 DATA_FILE = "../data.json"
 OUT_FILE = "../asbest.json"
@@ -55,6 +58,53 @@ def parse_project_html(raw):
     return termine, offen
 
 
+RE_PDF_HREF = re.compile(r'href="([^"]*gen_pdf\.php[^"]*)"((?:(?!</a>).){0,600})', re.S)
+POS_MAX_AGE = timedelta(hours=20)
+
+
+def kurztext_url(context, page, leo_url, raw):
+    """Ссылка на PDF «Kurztexte mit Preisen» (меню «PDF erzeugen»)."""
+    for href, inner in RE_PDF_HREF.findall(raw):
+        if "Kurztexte mit Preisen" in htmlmod.unescape(inner):
+            href = htmlmod.unescape(href)
+            return href if href.startswith("http") else f"{BASE}/{href.lstrip('/')}"
+    # запасной путь: отрендерить страницу
+    page.goto(leo_url)
+    page.wait_for_load_state("networkidle", timeout=25000)
+    href = page.evaluate("""() => {
+        const el = Array.from(document.querySelectorAll('div.item-text, a, span'))
+          .find(e => e.textContent.trim() === 'Kurztexte mit Preisen');
+        const a = el ? el.closest('a') : null;
+        return a ? a.getAttribute('href') : null;
+    }""")
+    if href:
+        return href if href.startswith("http") else f"{BASE}/{href.lstrip('/')}"
+    return None
+
+
+def fetch_positionen(context, page, leo_url, raw):
+    url = kurztext_url(context, page, leo_url, raw)
+    if not url:
+        return None, "kein PDF-Link"
+    r = context.request.get(url, timeout=60000)
+    data = r.body()
+    if r.status != 200 or not data.startswith(b"%PDF-"):
+        return None, f"kein PDF (status {r.status})"
+    with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
+        f.write(data)
+        tmp = f.name
+    try:
+        text = subprocess.run(["pdftotext", "-layout", tmp, "-"], capture_output=True,
+                              text=True, timeout=60).stdout
+    finally:
+        os.unlink(tmp)
+    res = kurztext_parser.parse(text)
+    keep = ("nr", "code", "freitext", "firma", "menge", "einheit", "ep", "gp", "status",
+            "text", "bereich", "gewerk", "kategorie", "unser", "aktiv")
+    pos = [{k: p.get(k) for k in keep} for p in res["positionen"]]
+    return pos, None
+
+
 def is_asbest(name):
     n = name.lower()
     return "asbest" in n or "probenahme" in n or "schadstoff" in n
@@ -84,6 +134,7 @@ def main():
             auto_login(page)
 
         ok = fail = 0
+        n_pos = 0
         debug_done = False
         active_lws = set()
         for pr in projects:
@@ -137,6 +188,27 @@ def main():
             })
             items[lws] = it
 
+            # Positionen mit Preisen — höchstens einmal pro ~20 h je Objekt
+            last = it.get("positionen_at")
+            stale = True
+            if last:
+                try:
+                    stale = datetime.fromisoformat(last) < datetime.now(timezone.utc) - POS_MAX_AGE
+                except Exception:
+                    stale = True
+            if stale:
+                try:
+                    pos, err = fetch_positionen(context, page, pr["leo_url"], raw)
+                    if pos is not None:
+                        it["positionen"] = pos
+                        it["positionen_at"] = stamp
+                        it["positionen_err"] = None
+                        n_pos += 1
+                    else:
+                        it["positionen_err"] = err
+                except Exception as e:
+                    it["positionen_err"] = str(e)[:150]
+
         browser.close()
 
     for lws, it in items.items():
@@ -150,7 +222,9 @@ def main():
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     n_open = sum(1 for i in items.values() if i.get("in_leo_active") and i.get("asbest_offen"))
-    print(f"Готово: прочитано {ok}, ошибок {fail}, асбест-объектов {len(items)}, открыт асбест {n_open}")
+    n_err = sum(1 for i in items.values() if i.get("positionen_err"))
+    print(f"Готово: прочитано {ok}, ошибок {fail}, асбест-объектов {len(items)}, открыт асбест {n_open}, "
+          f"позиции обновлены {n_pos}, без позиций {n_err}")
 
 
 if __name__ == "__main__":

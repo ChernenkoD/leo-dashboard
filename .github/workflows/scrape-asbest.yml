@@ -39,6 +39,7 @@ jobs:
         run: |
           pip install -r requirements.txt
           playwright install --with-deps chromium
+          sudo apt-get install -y -qq poppler-utils
 
       - name: Run asbest scraper
         working-directory: scraper
