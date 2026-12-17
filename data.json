@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:21:40.453634+00:00",
+  "updatedAt": "2026-12-17T12:29:21.216529+00:00",
   "tasks": [
     {
       "type": "neuer Nachtrag (von GU)",
@@ -65,13 +65,6 @@
       "due": "12.12.2026"
     },
     {
-      "type": "Fehlende Nachweisdokumente für Positionen",
-      "address": "Preußenstraße 31 26388 Wilhelmshaven",
-      "lws": "LWS-94227",
-      "leg": null,
-      "due": "14.12.2026"
-    },
-    {
       "type": "neuer Mangelauftrag",
       "address": "Preußenstraße 37 26388 Wilhelmshaven",
       "lws": "LWS-94396",
@@ -114,11 +107,67 @@
       "due": "18.12.2026"
     },
     {
-      "type": "Fehlende Nachweisdokumente für Positionen",
+      "type": "Rechnungsnummer vergeben",
+      "address": "Backhausstraße 11 37081 Göttingen",
+      "lws": "LWS-94826",
+      "leg": "LEG-166477-0",
+      "due": "19.12.2026"
+    },
+    {
+      "type": "neuer Nachtrag (von GU)",
+      "address": "Kattenbrookstrift 25 30539 Hannover",
+      "lws": "LWS-91084",
+      "leg": "LEG-166181-0",
+      "due": "19.12.2026"
+    },
+    {
+      "type": "neuer Mangelauftrag",
+      "address": "Ossietzkyring 19 30457 Hannover",
+      "lws": "LWS-90752",
+      "leg": "LEG-165597-0",
+      "due": "19.12.2026"
+    },
+    {
+      "type": "neuer Nachtrag (von GU)",
+      "address": "Eichenkamp 36 31789 Hameln",
+      "lws": "LWS-93435",
+      "leg": "LEG-169512-0",
+      "due": "19.12.2026"
+    },
+    {
+      "type": "neuer Mangelauftrag",
+      "address": "Lüneburger Ring 18 38448 Wolfsburg",
+      "lws": "LWS-84687",
+      "leg": "LEG-157362-0",
+      "due": "19.12.2026"
+    },
+    {
+      "type": "Rechnungsnummer vergeben",
       "address": "Regaweg 5 38120 Braunschweig",
       "lws": "LWS-93758",
       "leg": "LEG-169926-0",
-      "due": "21.12.2026"
+      "due": "19.12.2026"
+    },
+    {
+      "type": "Rechnungsnummer vergeben",
+      "address": "Preußenstraße 31 26388 Wilhelmshaven",
+      "lws": "LWS-94227",
+      "leg": null,
+      "due": "19.12.2026"
+    },
+    {
+      "type": "Rechnungsnummer vergeben",
+      "address": "Wiesenstraße 51 26603 Aurich",
+      "lws": "LWS-92235",
+      "leg": "LEG-167609-0",
+      "due": "19.12.2026"
+    },
+    {
+      "type": "Rechnungsnummer vergeben",
+      "address": "Wiesenstraße 39 26603 Aurich",
+      "lws": "LWS-86189",
+      "leg": "LEG-158644-0",
+      "due": "19.12.2026"
     }
   ],
   "maengel": [
@@ -134,7 +183,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=TQo%2BqSuS7eflyPg%2FM%2FDIikttUlYyUHNja0NnbTU0c1IrM0pDTG4xcTJUVCttQlhFWVkyOS9NNko0citFNzlSdlp4UjBpbHQrYlJCTE0zMzU%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=9GM0t3rGJRar8upKEkV8DXEzSTZrNGd4UDVFTjN2WkVSRmtYR0xJeVNlaWtreHFTUkhKTmN1S1hTREhSNnRHZjMxUGJQcTk3bXJkbFpSSW8%3D",
       "positionen": [
         {
           "code": "06.08.01.0050",
@@ -170,7 +219,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=W1%2FDsAt%2FlAm%2BnndRCMQoUUdpQVJmaEhBS0VDeEFOQjZXVVpiUVpjb0U0YWtnbUNRSkpHbDFYeEtpc3pMbVhweFZXdWVJd2FhaE5JcTVZU1Q%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=suL6%2Fvor8KNzJsWVFIQE8mV0b3ZnR3RwL1hnWjdOTGt4cCtuRHpOTk1nZnBTSjlCeW9Leks0MDA2Uk95OXJBZEFDN1lnb1VkRUFGQUluSGQ%3D",
       "positionen": [
         {
           "code": "06.01.02.0100",
@@ -197,7 +246,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=ATs5uFWViasab2DMUfP%2FgFMweVM5bk40eFNyRjhLbWkwTWM5TjNrSlA3OWc1YmNSRjFoTnhQK1AwZklURlBwTDJtblZ1NTBMbUNydmxoeG4%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=VoNRxUMazlcN0xQFYUz%2FIUxrY09IU0p1dkdCSnFaQmQ3ZGd4QmJuR2ljTUR2aWMwb2VaQ3RCWGZmZmxqOHF3dzYzdkI3b0xKYThvSVpCM1Q%3D",
       "positionen": [
         {
           "code": "06.01.02.0100",
@@ -224,7 +273,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=zxjmzwO8pP%2BO1A6pNtmfuUdCcUlkM25UTTl0bWR2ZE1wTVY2MHNJNWgxNEUrTncvVHQ3cVRCOERSaTFjSUZCT0ZSYkVpeGRiY3ZzNlUrc3I%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=7mYVNVKPqBIVnjQFNGWv71JqdmhmeHE3KzdUQzZwS2c1bWQ5dVZsRlpzdTNiRzhmYVlDSkNjNG82dGNyMkZjbVdsdXp4MmN3cG5sU3lsRXA%3D",
       "positionen": [
         {
           "code": "06.03.02.0340",
@@ -251,7 +300,7 @@
       "bauleiter": "Andrea Frahm",
       "innendienst": "Bianca Herpertz",
       "anzahl": 4,
-      "leo_url": "https://leo-pro.de/index.php?q=1xGpRt1JUWqOzB6QTO29iFVGMzFJTEVuc1F3NGlTbGlROG00VUJ5YVh1SVdoekRWOFRENHN3bkxQWkFoTDNkbGNPd2xtYTJHM0taZGpzV0Y%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=V2cPo9TxQvkPoW01d1WpHmQ4Ly8xbmFOOW1RQlI5NzB5djV5VXRKVDFtVm5JN2NpbWFlYmEwT09iY0ZHNEVwenZBUjREVllKRGtJZ2gwUTM%3D",
       "positionen": [
         {
           "code": "06.04.01.0030",
@@ -294,6 +343,33 @@
       "mangel_status": "teilweise"
     },
     {
+      "id": "M-LWS-84687-2",
+      "status": "offen",
+      "address": "Lüneburger Ring 18, 38448 Wolfsburg",
+      "lage": null,
+      "leg": "LEG-157362-0",
+      "fortschritt": 0,
+      "ausfuehrungsbeginn": "17.12.2026",
+      "fertigstellung": "31.12.2026",
+      "bauleiter": "Roman Bartsch",
+      "innendienst": "Rüdiger Funk",
+      "anzahl": 1,
+      "leo_url": "https://leo-pro.de/index.php?q=2lC3ch6EiJE96xATwGyQfGpjZ3g4TkN1TWpYK2FXMURjYkszdThHR2NRclBFeTlSUS93UlJ4VGhwaDlza2ZicGpQOTA2RVgyMGFaem1VZEQ%3D",
+      "positionen": [
+        {
+          "code": "06.03.03.0050",
+          "gewerk": "Maler (i)",
+          "status": "angenommen",
+          "leistung": "3 Zi-Whg mit Küche-Diele-Bad >60-70 m² Innentuerelemente lackieren (Gewerkecluster x3.2)",
+          "bereich": "WC",
+          "mangel_beschreibung": "Mangelhaft ausgeführt: Farbe blättert ab",
+          "menge": "psch 1,00"
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "mangel_status": "offen"
+    },
+    {
       "id": "M-LWS-86660-2",
       "status": "offen",
       "address": "An der Emilsruhe 10, 67657 Kaiserslautern",
@@ -305,7 +381,7 @@
       "bauleiter": "Willy Ciocca",
       "innendienst": "Jörg Nau",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=qL3wvh%2FM83rB%2BLguTOqfblZ2S1dVb2xkL2FUdWdxODFabWJmdVNJTFhtN1RNKzh4UmZnWmFKbXEvR1NxUTNub3cyKzBydE9pWXdnQUFhdHc%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=Yg16jpukcVl%2BGv8gsRxkZ1dtdUxOd2lMN1lnNmo1QkY5bDAyN2lEM3ZPejhHNmxWN2hrQUM4elc4QXJURnd0bjczSFN2MEszV1crR0NXVHg%3D",
       "positionen": [
         {
           "code": "06.06.01.0140",
@@ -332,7 +408,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=J%2FFXAaWxLWyrgVBDVV6TvmNMbnptMTF2dmU4by9yTXNMVkpSWXhGd1huUWdPWk1ZTWRHdzdOK2xHWHZXRHNyemFuUEE3UmUrQWlHMHFOMHY%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=spASB%2FeyuxlW0O5zsHXCIW8rcS82RFIxNE1NR2FQMS9XVTN1WEVyWVNqUGZVM1RxVWEvN013QzdkWjhJdFJFcERjM3hRK3NDQVhCK2xyZ24%3D",
       "positionen": [
         {
           "code": "06.08.02.0230",
@@ -359,7 +435,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=01fEWHZFQx9cPX63xhgBlGpDZkRsZFJBUDZIclBCaFYxcmJxVWVMMGhZQ1NxWUVNRVJZa3NFNVdvZGV5NFNPM2VIRDQyaS9CNGhITTBoV0s%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=whmebKCjKHojXqrlJfK%2FyWd0TjdZL0FlYVI5WTNQY2x1Szlyakc5bTl3OE1HamovUC94cmI5QjJwdHl3VXRTTE1GbHJBUFM4UE13REs0M1Q%3D",
       "positionen": [
         {
           "code": "06.06.01.0120",
@@ -375,69 +451,6 @@
       "mangel_status": "offen"
     },
     {
-      "id": "M-LWS-87556-5",
-      "status": "offen",
-      "address": "Potsdamer Weg 9, 38448 Wolfsburg",
-      "lage": null,
-      "leg": "LEG-159791-0",
-      "fortschritt": 80,
-      "ausfuehrungsbeginn": "16.09.2026",
-      "fertigstellung": "14.10.2026",
-      "bauleiter": "Roman Bartsch",
-      "innendienst": "Rüdiger Funk",
-      "anzahl": 5,
-      "leo_url": "https://leo-pro.de/index.php?q=tsRlNT2oeE7DaGkCwdnJ1TBlNG01NWR6YXR1Wm5VZ0cyS1ByWmcwMVIvOGkwWmJtby9jZVpWVFc2b3A4ci93cjJTcTlERTI4ZHdWTzk3bnE%3D",
-      "positionen": [
-        {
-          "code": "06.01.01.0140",
-          "gewerk": "Sanitär (i)",
-          "status": "angenommen",
-          "leistung": "Erneuerung Stranginstallation/Küchenstrang (Gewerkecluster x1.2)",
-          "bereich": "Küche",
-          "mangel_beschreibung": "Mangelhaft ausgeführt: Mangel aus Rechnungsprüfung Brandschutz nicht dokumentiert",
-          "menge": "Stk 1,00"
-        },
-        {
-          "code": "06.04.02.0030",
-          "gewerk": "Fliesen (i)",
-          "status": "Mangel behoben & geprüft",
-          "leistung": "Bad bis 5 m2 - Wandfliesen H ca 1,5m / Nassbereich 2,1m (Gewerkecluster x4.1)",
-          "bereich": "Bad",
-          "mangel_beschreibung": "Mangelhaft ausgeführt: Mangel aus Rechnungsprüfung Die Dichtmanschetten liegen auf den Baustopfen. Werden diese entfernt, sind die Manschetten nicht mehr dicht. Der Dichtstreifen an der Badewanne/Dusche ist nicht dokumentiert.",
-          "menge": "psch 1,00"
-        },
-        {
-          "code": "06.04.01.0030",
-          "gewerk": "Fliesen (i)",
-          "status": "Mangel behoben & geprüft",
-          "leistung": "Bad bis 5 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.0)",
-          "bereich": "Bad",
-          "mangel_beschreibung": "Mangelhaft ausgeführt: Mangel aus Rechnungsprüfung Abdichtung muss flächig, porenfrei und geschlossen sein Das Dichtflies ist wellig, Überlappungen scheinen nicht ausreichend, Überlappungen nicht überarbeitet usw.",
-          "menge": "psch 1,00"
-        },
-        {
-          "code": "06.01.01.0740",
-          "gewerk": "Sanitär (i)",
-          "status": "Mangel behoben & geprüft",
-          "leistung": "Zulage für die Strangerneuerung Bad (Gewerkecluster x1.2)",
-          "bereich": "Bad",
-          "mangel_beschreibung": "Mangelhaft ausgeführt: Mangel aus Rechnungsprüfung Brandschutz nicht dokumentiert",
-          "menge": "Stk 1,00"
-        },
-        {
-          "code": "06.01.01.0010",
-          "gewerk": "Sanitär (i)",
-          "status": "Mangel behoben & geprüft",
-          "leistung": "Baderneuerung, m. Badewanne, Stand-WC u. Zuleit. (Gewerkecluster x1.0)",
-          "bereich": "Bad",
-          "mangel_beschreibung": "Mangelhaft ausgeführt: Mangel aus Rechnungsprüfung DSV nicht nachvollziehbar - je Leitung Verwendung von T-Stück, aber keine Ringleitung - bitte um Klärung",
-          "menge": "Stk 1,00"
-        }
-      ],
-      "first_seen": "2026-09-22",
-      "mangel_status": "teilweise"
-    },
-    {
       "id": "M-LWS-88811-1",
       "status": "offen",
       "address": "Riemer Hof 8, 30853 Langenhagen",
@@ -449,7 +462,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=VGtNuxNaNfVMnsKa6WogWHdVN3FHR1lsTE1WS25HSldkZVRqU3ladWlVVXh0UGI3TnZsRTUyYkszcVp1cEZJOG5EOG1pTEVLSlF5ZGkzZVY%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=FBjpHn9UHQ5cQqpsAFyHxXUweXg3OEE0S0xGdmE0S2RRb0p6Nk8ra0JKOUhMYTFFOWtqZnIyK2JhUUVVOG0yemtxTG50Q2o4dlJMUFdlUUw%3D",
       "positionen": [
         {
           "code": "06.04.02.0060",
@@ -494,7 +507,7 @@
       "bauleiter": "Reinhard Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 4,
-      "leo_url": "https://leo-pro.de/index.php?q=RigZ7yOF%2FpJs20ctmMW7GlFkRzN4aUxkc3Q0UWJSbkxoUzUydm5hbTZRREhhUURMUlM3STNEYk9iV3RVcEh2YTlYMHMyaHUvWE9BU1h1b3c%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=djKPin9if8K7ap1uW02q6mZEN0tYejdSNEhIa0pSNWh0ZUNUMTIyYjhtanFFVkpnbmEyT2Z0cXFWTzI2STV4cXhFTDQxUVdZUGxRSVBCM3o%3D",
       "positionen": [
         {
           "code": "06.08.02.0300",
@@ -557,7 +570,7 @@
       "bauleiter": "Reinhard Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=za%2BNK8Bkuby%2FxOZgd9cn8HgrdVdWUWQ1ZWd5STVCb0hGazAxSnZVZSs2YUlHR0M5ZENCVytuMTFsUlhobUZsejFwSlRwVDZtVm1kMXM1TWs%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=KsfWHQ8J8XvtdIU8xUwZjnp1citEZ1BlSFRpU00zQTlCVzIxNFR2dGRQN3ZrVmYvR280czM4bHdZTDdFV0lZT0YzWmZuakhpYzR0R01menQ%3D",
       "positionen": [
         {
           "code": "06.03.02.0220",
@@ -584,7 +597,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=nU6%2F5BP7pQOj384LorPADE5VdFdxaFphMDdJbm5lN1QwbnJ5UWFtcEJjOThjUWFFaW1PdlI2UExUWitURzhSNDh1b1BFRXpqVk1ZOVA2Vms%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=JRd96MZW0xpgw0ddJXVaXWE4OGVBMW5uS3NwOHVQRi9NcW5nUHF3QmpjOW5UWmhmcWZMNGNMQ3BTSk9oVE5LNU1XZmxMdEJoNkJqaERydXM%3D",
       "positionen": [
         {
           "code": "06.01.01.0020",
@@ -629,7 +642,7 @@
       "bauleiter": "Reinhard Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 8,
-      "leo_url": "https://leo-pro.de/index.php?q=ha1nKxEL5hKaQ3Mkj1oA0Ux6d0xyU3lqOFBqWVZFclhZQkRaSWxxSVU1YUhzeTQvNnoyYWlCbFBNUElwYkFPRFhzbGY1WUVLSXVweTlZNlU%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=r1W7C6E7JzDO1RHTdkQOZjIyUkRocTYrNm1mMzFmV0w2bFNvQnY1aTVGZnhFSEM5Rm9scnBiRENYd0RJK2NhNmJBSDE1L1NDTmpobGs5cTI%3D",
       "positionen": [
         {
           "code": "06.06.02.0260",
@@ -719,7 +732,7 @@
       "bauleiter": "Andreas Brunke",
       "innendienst": "Rüdiger Funk",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=yJG3BXm0LBca8Zj6LPoSVmhQR1ZwYWF0RTdlZnNyUW1VSGNsRHp3SzV0YjJtUFVYeUZrTTZmMzNZZlJJb3lBSnJWR1d4S1NnVVVONzc3Vm4%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=ps4W2rCKvjqlLU%2BOq%2BvNgFdKdDlramI4R3FIcmI4eENTR2R3RXNRdS9PNWdsbklvZXRka1RNZHR6N1FWcW5iYlptUG4yL1kzQ1QzWFFHUXc%3D",
       "positionen": [
         {
           "code": "06.01.02.0100",
@@ -764,7 +777,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=8aqgrkErt%2F9k7BLtYrGe0kp2VFZhUEZ4NU9qS2NCb1I2eVFpdjNndVl0eUp0TjlsdVZQeE9qK3VFUTA1NzJVU3lENHpVZmZFUzZ1QWNFMVk%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=xoUVaZ7mMjDXOglxmxJ%2FY29ycGVDWTNUNUpYRFhZU2RzbmRaNFExVTIrcmx6a0JYejRLenc3aEJXbVBac0lMSHhuL2c3K09keWtpaWpPa2w%3D",
       "positionen": [
         {
           "code": "06.03.03.0050",
@@ -827,7 +840,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=g7vGpjYv3MVQLatrXhXhk0RqRTZkNDNMSzNXY2doaU5yZS8wUFBhOTN4dXBrckdYbWVQQXQ3QitVZnpXQ1I0ZjhuYWRSZXNjaTlmUlFzZ1M%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=6cfk15AI5fgL%2BSxDqTnAPk5Gekg5MnBxQ0NDa2tYSVM3cERWK3RWMkxKdGZ6U3RmUE5lZWNxZ1VpVUg1alFNRUNLdVpZcGpYT2xjNlRhNE8%3D",
       "positionen": [
         {
           "code": "06.03.01.0610",
@@ -843,60 +856,6 @@
       "mangel_status": "offen"
     },
     {
-      "id": "M-LWS-91086-1",
-      "status": "offen",
-      "address": "Goerdelerstraße 4, 30457 Hannover",
-      "lage": null,
-      "leg": "LEG-166035-0",
-      "fortschritt": 100,
-      "ausfuehrungsbeginn": "07.12.2026",
-      "fertigstellung": "10.12.2026",
-      "bauleiter": "Frank Schmidtmann",
-      "innendienst": "Rüdiger Funk",
-      "anzahl": 4,
-      "leo_url": "https://leo-pro.de/index.php?q=TDRcU1Rnl0E%2FyiJLTVAUCHdGVW16M0szN3YyK1BrZWNvVUpHa3FLWWErTS80TURlU0FSMXJrdjV0a3NuTzk1QWtHVEJJK1d6bGU2R1BjQXc%3D",
-      "positionen": [
-        {
-          "code": "06.08.02.0210",
-          "gewerk": "Elektro (i)",
-          "status": "Mangel behoben",
-          "leistung": "Wechselsprechanl., Wohnungsstation, Einzelbetrieb (Gewerkecluster x8.1)",
-          "bereich": "Eingangsflur",
-          "mangel_beschreibung": "Ohne Funktion",
-          "menge": "Stk 1,00"
-        },
-        {
-          "code": "06.03.02.0180",
-          "gewerk": "Maler (i)",
-          "status": "Mangel behoben & geprüft",
-          "leistung": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² Wiederholungs-/Sauberkeitsanstrich Wand (Gewerkecluster x3.6)",
-          "bereich": "Wohnung",
-          "mangel_beschreibung": "Im SZ Fingerabdrücke und roter Staub auf wand",
-          "menge": "psch 1,00"
-        },
-        {
-          "code": "06.02.01.0030",
-          "gewerk": "Reinigung (i)",
-          "status": "Mangel behoben & geprüft",
-          "leistung": "Reinigung einer Leerwohnung >40-50 m² (Gewerkecluster x2.0)",
-          "bereich": "Wohnung",
-          "mangel_beschreibung": "Mangelhaft, Auf sämtlichen leerrohren noch Bohrstaub in rot, schlieren auf Laminatboden,",
-          "menge": "psch 1,00"
-        },
-        {
-          "code": "06.06.01.0180",
-          "gewerk": "Tischler (i)",
-          "status": "Mangel behoben & geprüft",
-          "leistung": "Türblatt kürzen (Gewerkecluster x6.2)",
-          "bereich": "Sz",
-          "mangel_beschreibung": "Nicht ausgeführt, in Küche schleift, SZ geht nicht zu",
-          "menge": "Stk 1,00"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "mangel_status": "teilweise"
-    },
-    {
       "id": "M-LWS-91192-2",
       "status": "offen",
       "address": "Über dem Wechsel 20, 38448 Wolfsburg",
@@ -908,7 +867,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=z8ftUgo45MYBiPrctSisO245dUEvNFp5NDhRamR3NldjMVpmRnc1WDRQRGNXaEJ6cElJS09lUUtMRmxvRE1ua3ZyMkkyWTQ5SVJCRHZqU2M%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=fHOxDzuTOKNI1qcjPbHZ9i9nV3U4QWxPMW9nTTIrSXVEREJQME5iTlZYN1k5dkVkQWxWakY5b1NTejJDZzhaVm1ITjViY01zd1Y4RHJFTXI%3D",
       "positionen": [
         {
           "code": "06.01.01.0316",
@@ -935,7 +894,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 7,
-      "leo_url": "https://leo-pro.de/index.php?q=b4BN0%2FqAJqyiM02JIjxAUGxyVUljZ09hU0p6aVdOdGIxN1hwK2tXV3ZlTFoxM1dBMTV6R0RqSmhHeVB6VDlwRHJRU01KU0pMdy9OVHI3Mms%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=TZMDgI%2B8FIo37dA8IUsYdDJ2ajhMVzlpU25rTUJBU3lFWjNWZ09OOW52U1ZmVW1vdXJzZXNQRGt4UFEzYXZTWk8yUlE1eXFwY0RuVldhaXY%3D",
       "positionen": [
         {
           "code": "06.08.01.0020",
@@ -1016,7 +975,7 @@
       "bauleiter": "Reinhard Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=br8eXNA5WTJmDGHFyfYYz0RQbHlpb0RCWXlQa3p0c0Z0Y25LVVIwME42L3BDRVhobTVoWHZ1TWt6cnMyYmZKb2dUN3RXZGIyK0JoaHR0U2g%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=kgdXpBbPE2%2FxzpDROHRJkmpWazFGYTU2d3cxdHdFTEhRSENGZGYwRGZSc0lpZ1djcWRybVJoNHozOUJjQVJucmtPQzR5U3IyRERJU0U5bjU%3D",
       "positionen": [
         {
           "code": "06.03.01.0450",
@@ -1052,7 +1011,7 @@
       "bauleiter": "Andrea Frahm",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=T%2F%2FsB7a745gBEp76eMpJVDEzcFV3V3loM1QyRlNTbTgrdjAxeWc0dDFyZUdiTUhQbTE0WnlzSWNodWhqR2NrUVRuejNBMDZsVVhNYVhraGw%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=bhHvFTwDREDVPRRIX0Q4MTFVRFo0MWtPZ2pzeHJYU0g0Q2dSbXBTMmpubVRqVXk2NmhnaGpoRXBidWdNSGlNc1BYRXZ4T0V0OEZReEFlR3o%3D",
       "positionen": [
         {
           "code": "06.06.01.0140",
@@ -1079,7 +1038,7 @@
       "bauleiter": "Reinhard Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=%2F7UM6t2T2PjoexuvvJ7K1zZVaXl3RE8zRVZ3S1dGdU9JZE4vcjI0RnllUGovMFRSeG9RWFlJYXVFdzdBc25jdUdPcjVrcW41MkwzRzNUMjc%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=vcwlOQD38HdBBIJtf3XRxUp2S2VPQjlUU29WRktJNDN3WXJScExDOU05RnVpNEMyblQ0RHlPUFQ3eUNueGZBSVFSL3VyWDB4RXlHR0U0MGQ%3D",
       "positionen": [
         {
           "code": "06.08.01.0200",
@@ -1115,7 +1074,7 @@
       "bauleiter": "Reinhard Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 16,
-      "leo_url": "https://leo-pro.de/index.php?q=15AERXsPH6hfkN25HDzMLXkyNG5XSzg5bzRQZ09qdmF0Z2JUY01OeHNEWm02LzNDb2dHdnQ5ek9rRHVESGNmVXJiNld0allGMlhZNGRpelM%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=hBBiGcOcpSMzUvYiPtTE1DhOZndQUnBJVXFlM1JYSXpmR3k1c01VdnFaV1VZWXZ4aHFrU0YrdHB2VjRqWmdHcnQ5SndJRytyTXFTLzV6aFQ%3D",
       "positionen": [
         {
           "code": "06.01.01.0190",
@@ -1277,7 +1236,7 @@
       "bauleiter": "Andreas Brunke",
       "innendienst": "Rüdiger Funk",
       "anzahl": 6,
-      "leo_url": "https://leo-pro.de/index.php?q=fg0RcOlxA1hXKXWfbieCl3oyMndiK0hkU3RWdHRLMjlJTFpMemxBTmlZVlJEaHFFNjhQRTBFN1RxdTZVbk5XMmh0dlRmbnVqZUhiY1U0QWQ%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=NYXolISZmBMA9UHtcmYvelB5aTF0OGJuTVBqVFpmWTc2QksvL1h6K2wvemdEU3ZlcmZPVUZ2TUxtYTZGeURWVzk2bFoxa1NOVmkybHJrcEY%3D",
       "positionen": [
         {
           "code": "06.03.04.0080",
@@ -1349,7 +1308,7 @@
       "bauleiter": "Andreas Brunke",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=D0y8dFpGr3RDVbQHRwV4OVlpVmlXZ0dtdlM3SWUrN3VqUFJJeHdML1VneXRXRjVFMUhsQ1dMRW1DQXpjKzNOZWxoWnZQTjl3Q2RlNmx2WVI%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=m%2Fm8mcbYiOpg7iw5v7HXwjViZmFtdWs1eng2VkxHYk5QeHYyQ0RzV2hzMHM4TjJxR2RrQkh2SFZBOGRSYzJLRkpZVXovL3JWYnNPYXN3NEE%3D",
       "positionen": [
         {
           "code": "06.01.01.0520",
@@ -1376,7 +1335,7 @@
       "bauleiter": "Andreas Brunke",
       "innendienst": "Rüdiger Funk",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=dmhwpsNHnUBM3oSw5lVYu1dlQjZ0SnROQzR1dXc0aVFIVFpVU3lSaDdqWSt3ZEU3ai9oWW1yUFJtellSaXlhbXBZM3VTYUErWkFFMDlSQXY%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=FSSRLpRY92baZmLykT1XZGdNOG00YUtJRHF1NHczcFFyVjdzM2VpeVBnRVhXMGYxMndZbmR1eTVEa1JhYlVQak5udThsSHFYMzlJbWZkK1c%3D",
       "positionen": [
         {
           "code": "06.03.03.0130",
@@ -1421,7 +1380,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=JRA5g5lJxjdBvNLWl441kDhsTE5OSHNvcWhNRkx4UzlEQTZZa29jaFYrS2VyUVFZWjY1aC9tZEppWmxTTGY0WEo3T1Z5U0FVUW4zN0pLRFc%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=rNjvciaEcPhSJeUqxIi2SklpMEEyV012RG93N0k5QWZiNWViNmIxbDA3Sy9PYklsVUw0WmNIdHVNalJUMDN2c1g0SmZNT204cy8xTytXYjQ%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1466,7 +1425,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=6RZmSJVPQwf8Zn1TNVyRxVgrUDNLRnNIRXhuLzVLU3loM0tJcDVVYjlxa0JCV0RoWlB2b3F2KzcvZGxWb1hmNkgvV1o5OXJvV3VSU0tTOVU%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=gOgNedY0YyhVjXz7LEQGlVVlTlo3SEt4L2Z0YmJVSVN4OHlNdDhGOVlKSENOTGhVWHZRVklXQUR1TEpydURHS0k2bkZtUTl3MDVJMnJ5MkM%3D",
       "positionen": [
         {
           "code": "06.04.01.0030",
@@ -1511,7 +1470,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=kzlrlDks8X2Na7Np1Qdd0TZxQmRySnBxcm1QS2EwYUI5VndKeFh2YTNQeUcySVRCaWYyMGkzVWNOWTZmYzBYeTUweXViTVZuS0ZJMTJDMlg%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=l%2Fn%2BGTd1XkRirbebLYdcDm0wV2FoNGc3L0phc2wvb3FqajJhWCsyaVh5QWZrdlNVbVpmNTBnbzlXaHRFMUpXUDFyWm0wMVhQZyt4WHNvYWY%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1556,7 +1515,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=AgTdVJ2r%2FutWGXVYd2oFSkJHN3E4OU8zQkhDRnd4UUZSUmswU04vSmUwOWJxZlNKZ3dudmQ1VmZRbVVoYUdSbHVnRzFpdWZaWlVXVms2MUo%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=HrVU9wMQ6qH8gjbGnMTgZFd2NnAzZHMwMHNwdjBpYmdCWWgrb2lGOFEwWUU2S1FwRlFBVFVCSktWZDBmSWVWcVJNVXBCQkU1Uk5YWFVDeDA%3D",
       "positionen": [
         {
           "code": "06.04.01.0080",
@@ -1592,7 +1551,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=TsGJXuvie%2B9OPx6OXSqdimV1OUhiN3UwOEZueldzcjFoOWFsMXV6MXZUbFpKVXhZTS94c0xocjVFRzhMREcrQWVWaVIzWnphL3V4MU9aMzA%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=TyU1Pt9fxkdeOJH8wKz1n2FkRmw4cUhnOXZCaFhEZC9jbHFuUHZyYVU2a0JmYWNiT1l2WXRnUG4rU2lZbW92RUJET0gvS3lVbUNBT3o5TFg%3D",
       "positionen": [
         {
           "code": "06.01.01.0020",
@@ -1637,7 +1596,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=D851UbiE43%2BBUiVcwDx7p2FmV2xYdHQ1dllPQ0FnemFuMHBIaTduN1lidTVleHFTdmFaSm8yL3didmpxeWlnR3haeU05Z09uUXZXQldnR0U%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=NTIYwHAf8IDoc2p9zFD9fWJRYlhLWTJLNy8rZHQxeDVaZy9JTUV1ckdrVkorbzhidEV2bmE1N1VHbVJib1U0TXFFdmtTY3psZHFZZ0ZVZzU%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1682,7 +1641,7 @@
       "bauleiter": "Andre Sudholz",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=P%2FYYIt9A0dfbDFlGbHO5gmZiU0FRaFZCSjlSRFA4ZVFjR3Bzb0srY2xTcHE0aWIzTHpuSkV1KzNWemVwNHMrZnhOSGZabTcvSWRMcmRsVy8%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=Mr0%2BmqPV%2BBdOMntutEA2rlZzWFdmMGNDVlFDYXdDNzdldjVySkJaaUlxTFVkdjBvUnZCc0xGSURNZmJhTGxQQ042WHpmdDR0R2xCRW9reHA%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1727,7 +1686,7 @@
       "bauleiter": "Andre Sudholz",
       "innendienst": "Bianca Herpertz",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=HHnglTz7Cbcvsd%2Bsj4sw3DFLOWZNZmU2aXB3UWVLTTA4Uy94bERSRXF2cVJiOGlaZUdsYVhvN1Bmemp5WnJnMU9qU2F5UHR6eHBSdjlWbUM%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=zlRAM4mhRMfYbLeszuYyCHRlR09JTU84Z2d2MmZoZ1Q5L1piTHRZbFlVWlhUNUFaQnFIVUxjeURMVk9xcUpCa0FRRURKZG85aUdkbVVBYjU%3D",
       "positionen": [
         {
           "code": "06.04.01.0080",
@@ -1772,7 +1731,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=j%2FbdijuZiEV%2BsxAkYuGJZHQ1VFFKWW5EZ3M1bEVqNlZWY0IxdWpZV0xqZTFQdldiUzNjQ2RZaGNxRndQMCtVL2ZXR2ZJeWc1ell6TDV2RVc%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=55vGkf8SEKoU5wyj0w7Of1IvbzAyZURVUEZCQU5XOVZSZUZqclZha0I0RGUreFVlUFh5TUVGTFNxR0hzKzdvYXhGZGNoZWgreHZud0Q2aDE%3D",
       "positionen": [
         {
           "code": "06.01.01.0015",
@@ -1817,7 +1776,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=SGM6Sjl1K3otgbI%2FAKauTzJqRElIRW1GYjcyZFM4L2JKeVJZN2lVejVuTkZhVG9FVmxpRFQ4Q0IwdW90RVAzaHp0UmtTWDBnYVB4NFhnS2E%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=1K0UGbfHBgAtV5RTIJB7OkFUcWovaDhFVGY0SWRzTjdxU21CMlUwa0lRWjFmOXQ2MlBpRGJ1THdCdCtXb1MwS3dib3RiWUlmSUNtYzRybE8%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1862,7 +1821,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 4,
-      "leo_url": "https://leo-pro.de/index.php?q=9gam6bp6uw2M6NwUdaDGFHl3Q25mdE1GK0JrcHdlV0RHRGFkMEQxNVNrYTlQa2U4SVN3b05YWm5lUzFQM3RBaTZrdFZaczZ5QjNzWHJIaFM%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=MEl%2F9RF0Py9kK%2BxCOdbyoWttdk8wYjZ2VytnT0Q4OGlVNFpNZWx6K2NPQlJVZFFrVUl0QTVnV0FwYXduZHc0MUVTTHVNWmlDVldFMmpuQTQ%3D",
       "positionen": [
         {
           "code": "06.01.01.0090",
@@ -1916,7 +1875,7 @@
       "bauleiter": "Andre Sudholz",
       "innendienst": "Bianca Herpertz",
       "anzahl": 7,
-      "leo_url": "https://leo-pro.de/index.php?q=BvnjLf7t7jDUmC3rfq1FwE03clBBVElTZGM1S1VxWnNHOS9DdGZCTW9uNDBtb2FjL2R2Uk1ybHpmRkF4eFo4bkdVMWltcnlhdnFVd0ZsSXQ%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=%2FjqyB32Ouwzgj6Kv3IgOjTJra1JxSUl4U2RYQ2VNU3NDc284eS9KMjVPZEpUN2J3Q2xNLzA0MnkwL3dHSnVGM2FTdWFzd1ppcFhoUk5sTDk%3D",
       "positionen": [
         {
           "code": "06.08.01.0200",
@@ -1997,7 +1956,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=APX9SaSd4L6rsU%2Fm8PFdjlRaS0VTL3VqalMxT1NISkRCckJySTZmakFPWFViNXFKTU5HdzJlMGFlQ2ZuVmJyUE9Hb25INTRObWI3cVVxZUg%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=%2FdVT%2Bp7zD2AaFUYRpoOFWlBlNVQ3b0l5eHczZ3ZIcVV6STZyVm0zMmZ3Vk4zejdqdVVKWFZ6SlJiWE5PUlF0bzUvelJxbDRlcFZjeEUycHE%3D",
       "positionen": [
         {
           "code": "06.01.01.0020",
@@ -107936,7 +107895,7 @@
       "baustopp_start": null,
       "baustopp_ende": null,
       "leo_url": "https://leo-pro.de/index.php?q=OzjU5FXgF%2B3MbHy40YLjgFFzSHJqUCs1azNnQkdYcUZhOG5Bc29HanJ1VlcvQkhpR0IzUjZJd2pNRFlYcnFoYjFkejBreEhXVXdXZVN5M2g%3D",
-      "has_mangel": false,
+      "has_mangel": true,
       "archiv_mangel_count": 1,
       "is_ghost": false
     },
@@ -110633,7 +110592,7 @@
       "start": "01.06.2026",
       "ende": "16.12.2026",
       "amount": 10175.06,
-      "fortschritt": 0,
+      "fortschritt": 1,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
       "baustopp": false,
@@ -113289,7 +113248,7 @@
       "baustopp_start": null,
       "baustopp_ende": null,
       "leo_url": "https://leo-pro.de/index.php?q=0UoArKXPLFUouJZAtjVZmlRKUERkTis2K2hHZ3RxVlIwTnJvL2pmSzZsYlFkUWRsazdYb2tjOU9TZjdUNy8rUFFsYS83QUJwOXhieWN6WGw%3D",
-      "has_mangel": true,
+      "has_mangel": false,
       "archiv_mangel_count": 4,
       "is_ghost": false
     },
@@ -114784,11 +114743,11 @@
       "address": "Travestraße 2, 38120 Braunschweig",
       "lage": "3. Obergeschoss rechts",
       "bauleiter": "Reinhard Bartsch",
-      "start": "21.09.2026",
-      "ende": "06.11.2026",
+      "start": "31.07.2026",
+      "ende": "14.08.2026",
       "amount": 11471.66,
       "fortschritt": 100,
-      "status": "Veröffentlicht",
+      "status": "Vollständig abgeschlossen",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -115721,8 +115680,8 @@
       "address": "Helaweg 26, 26388 Wilhelmshaven",
       "lage": "Dachgeschoss",
       "bauleiter": "Thorben Werner",
-      "start": "17.08.2026",
-      "ende": "11.09.2026",
+      "start": "24.08.2026",
+      "ende": "08.09.2026",
       "amount": 91.99,
       "fortschritt": 100,
       "status": "Veröffentlicht",
@@ -116700,7 +116659,7 @@
       "ende": "30.11.2026",
       "amount": 19100.35,
       "fortschritt": 100,
-      "status": "Vollständig abgeschlossen",
+      "status": "Beendet",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -117461,7 +117420,7 @@
       "lage": "2. Obergeschoss links",
       "bauleiter": "Corina Dorkel",
       "start": "02.11.2026",
-      "ende": "18.12.2026",
+      "ende": "28.12.2026",
       "amount": 22660.9,
       "fortschritt": 0,
       "status": "Veröffentlicht",
@@ -117560,9 +117519,9 @@
       "start": "10.11.2026",
       "ende": "18.12.2026",
       "amount": 14711.08,
-      "fortschritt": 19,
+      "fortschritt": 100,
       "status": "Veröffentlicht",
-      "abgeschlossen": false,
+      "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
       "baustopp_ende": null,
@@ -117656,8 +117615,8 @@
       "bauleiter": "Frank Schmidtmann",
       "start": "03.12.2026",
       "ende": "28.12.2026",
-      "amount": 968.32,
-      "fortschritt": 3,
+      "amount": 2620.74,
+      "fortschritt": 1,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
       "baustopp": false,
@@ -117678,7 +117637,7 @@
       "start": "03.11.2026",
       "ende": "18.12.2026",
       "amount": 24428.44,
-      "fortschritt": 0,
+      "fortschritt": 8,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
       "baustopp": false,
@@ -117871,7 +117830,7 @@
       "ende": "01.12.2026",
       "amount": 160.9,
       "fortschritt": 100,
-      "status": "Vollständig abgeschlossen",
+      "status": "Beendet",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -118048,7 +118007,7 @@
       "baustopp_start": null,
       "baustopp_ende": null,
       "leo_url": "https://leo-pro.de/index.php?q=ViWZJ2qki0A43cAMLdOC3FpJMnFaZlV2Ky8yVW1ZSTRUajNaUWJDQ2ZhSU8vODFQOWFUTGROQVI1VVlyNGlyRncyS1hMT1ZZQXl0V3BwN3M%3D",
-      "has_mangel": true,
+      "has_mangel": false,
       "archiv_mangel_count": 0,
       "is_ghost": false
     },
@@ -118372,10 +118331,10 @@
       "lage": "1. Obergeschoss links",
       "bauleiter": "Reinhard Bartsch",
       "start": "24.09.2026",
-      "ende": "24.11.2026",
+      "ende": "20.10.2026",
       "amount": 24355.05,
       "fortschritt": 100,
-      "status": "Veröffentlicht",
+      "status": "Vollständig abgeschlossen",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -118698,7 +118657,7 @@
       "bauleiter": "Roman Bartsch",
       "start": "01.12.2026",
       "ende": "18.12.2026",
-      "amount": 2216.27,
+      "amount": 2424.41,
       "fortschritt": 0,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
@@ -118815,7 +118774,7 @@
       "lage": "3. Obergeschoss rechts",
       "bauleiter": "Reinhard Bartsch",
       "start": "03.12.2026",
-      "ende": "29.12.2026",
+      "ende": "09.01.2027",
       "amount": 18167.86,
       "fortschritt": 0,
       "status": "Veröffentlicht",
@@ -119031,7 +118990,7 @@
       "bauleiter": "Reinhard Bartsch",
       "start": "01.12.2026",
       "ende": "04.01.2027",
-      "amount": 16048.06,
+      "amount": 17672.53,
       "fortschritt": 0,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
@@ -119285,7 +119244,7 @@
       "lage": "10. Obergeschoss rechts",
       "bauleiter": "Reinhard Bartsch",
       "start": "01.12.2026",
-      "ende": "17.12.2026",
+      "ende": "21.12.2026",
       "amount": 5829.3,
       "fortschritt": 0,
       "status": "Veröffentlicht",
@@ -119508,7 +119467,7 @@
       "lage": "2. Obergeschoss Mitte",
       "bauleiter": "Corina Dorkel",
       "start": "01.12.2026",
-      "ende": "12.12.2026",
+      "ende": "22.12.2026",
       "amount": 7372.56,
       "fortschritt": 0,
       "status": "Veröffentlicht",
@@ -119532,7 +119491,7 @@
       "ende": "16.11.2026",
       "amount": 13366.96,
       "fortschritt": 100,
-      "status": "Veröffentlicht",
+      "status": "Vollständig abgeschlossen",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -119897,7 +119856,7 @@
       "ende": "19.11.2026",
       "amount": 9276.56,
       "fortschritt": 100,
-      "status": "Vollständig abgeschlossen",
+      "status": "Beendet",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -120318,7 +120277,7 @@
       "ende": "13.11.2026",
       "amount": 20352.36,
       "fortschritt": 100,
-      "status": "Veröffentlicht",
+      "status": "Vollständig abgeschlossen",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -120556,7 +120515,7 @@
       "ende": "05.11.2026",
       "amount": 1913.55,
       "fortschritt": 100,
-      "status": "Veröffentlicht",
+      "status": "Vollständig abgeschlossen",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -120669,7 +120628,7 @@
       "lage": "1. Untergeschoss links",
       "bauleiter": "Corina Dorkel",
       "start": "01.12.2026",
-      "ende": "18.12.2026",
+      "ende": "22.12.2026",
       "amount": 4882.07,
       "fortschritt": 0,
       "status": "Veröffentlicht",
@@ -120692,18 +120651,16 @@
       "start": "01.12.2026",
       "ende": "18.12.2026",
       "amount": 1542.45,
-      "fortschritt": 10,
+      "fortschritt": 100,
       "status": "Veröffentlicht",
-      "abgeschlossen": false,
+      "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
       "baustopp_ende": null,
       "leo_url": "https://leo-pro.de/index.php?q=JzrOSL2GX7Njf8uE9hJtgzJyNnVKSjF3Njd4WEEraEpWaUN0VGNEVWU5WDZ4V0xJMWQ1YXBORVNPVktwMWpsa0o1OW1pd2dSZE12eVVMTVM%3D",
       "has_mangel": false,
       "archiv_mangel_count": 0,
-      "is_ghost": false,
-      "abgerechnet": 0.0,
-      "leistung_geprueft": null
+      "is_ghost": false
     },
     {
       "lws": "LWS-92696",
@@ -120987,9 +120944,9 @@
       "start": "09.11.2026",
       "ende": "03.12.2026",
       "amount": 10147.27,
-      "fortschritt": 20,
+      "fortschritt": 100,
       "status": "Veröffentlicht",
-      "abgeschlossen": false,
+      "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
       "baustopp_ende": null,
@@ -121239,11 +121196,11 @@
       "address": "Kattenbrookstrift 29, 30539 Hannover",
       "lage": "1. Obergeschoss rechts",
       "bauleiter": "Frank Schmidtmann",
-      "start": "19.11.2026",
-      "ende": "30.11.2026",
+      "start": "01.11.2026",
+      "ende": "01.12.2026",
       "amount": 391.6,
       "fortschritt": 100,
-      "status": "Veröffentlicht",
+      "status": "Vollständig abgeschlossen",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -121791,7 +121748,7 @@
       "ende": "24.11.2026",
       "amount": 5613.49,
       "fortschritt": 100,
-      "status": "Veröffentlicht",
+      "status": "Vollständig abgeschlossen",
       "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
@@ -122238,9 +122195,9 @@
       "start": "26.11.2026",
       "ende": "10.12.2026",
       "amount": 8666.58,
-      "fortschritt": 0,
+      "fortschritt": 100,
       "status": "Veröffentlicht",
-      "abgeschlossen": false,
+      "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
       "baustopp_ende": null,
@@ -122340,7 +122297,7 @@
       "bauleiter": "Nizama Hallix",
       "start": "30.11.2026",
       "ende": "28.12.2026",
-      "amount": 22117.57,
+      "amount": 22164.62,
       "fortschritt": 0,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
@@ -122912,7 +122869,7 @@
       "bauleiter": "Nizama Hallix",
       "start": "30.11.2026",
       "ende": "28.12.2026",
-      "amount": 21255.85,
+      "amount": 21464.97,
       "fortschritt": 0,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
@@ -123203,7 +123160,7 @@
       "lage": "3. Obergeschoss rechts",
       "bauleiter": "Reinhard Bartsch",
       "start": "10.12.2026",
-      "ende": "19.12.2026",
+      "ende": "18.12.2026",
       "amount": 1361.42,
       "fortschritt": 0,
       "status": "Veröffentlicht",
@@ -123288,7 +123245,7 @@
       "bauleiter": "Nizama Hallix",
       "start": "14.12.2026",
       "ende": "21.01.2027",
-      "amount": 22722.29,
+      "amount": 22911.05,
       "fortschritt": 0,
       "status": "Veröffentlicht",
       "abgeschlossen": false,
@@ -123449,7 +123406,7 @@
       "lage": "2. Obergeschoss rechts",
       "bauleiter": "Frank Schmidtmann",
       "start": "15.12.2026",
-      "ende": "16.12.2026",
+      "ende": "30.12.2026",
       "amount": 217.32,
       "fortschritt": 17,
       "status": "Veröffentlicht",
@@ -123783,7 +123740,7 @@
       "lage": "2. Obergeschoss links",
       "bauleiter": "Frank Schmidtmann",
       "start": "08.12.2026",
-      "ende": "18.12.2026",
+      "ende": "30.12.2026",
       "amount": 133.33,
       "fortschritt": 0,
       "status": "Veröffentlicht",
@@ -123974,18 +123931,16 @@
       "start": "09.12.2026",
       "ende": "10.12.2026",
       "amount": 49.82,
-      "fortschritt": 0,
+      "fortschritt": 100,
       "status": "Veröffentlicht",
-      "abgeschlossen": false,
+      "abgeschlossen": true,
       "baustopp": false,
       "baustopp_start": null,
       "baustopp_ende": null,
       "leo_url": "https://leo-pro.de/index.php?q=8bCfmc0mSbwAXAvlndLCMVBsU2VlVTZSZDZqbWRmaXBOSHhLWFZBbUEzMGNNbDlsaGZ1MlErUW5UU3BRZ25JdlJaWU12RmFiajhNS1E0Vnk%3D",
       "has_mangel": false,
       "archiv_mangel_count": 0,
-      "is_ghost": false,
-      "abgerechnet": 0.0,
-      "leistung_geprueft": null
+      "is_ghost": false
     },
     {
       "lws": "LWS-94827",
@@ -124460,6 +124415,48 @@
       "baustopp_start": null,
       "baustopp_ende": null,
       "leo_url": "https://leo-pro.de/index.php?q=T2zjfJIbUYtg12HdmmE8THIyV0U0b0prSUZYMnY5cUU0cVgreDV5OU5ZSUdOU2VpK2NjY3QyUnRrTGNYUVkyeTBvRVh4M1JBQTR5aGE4TXI%3D",
+      "has_mangel": false,
+      "archiv_mangel_count": 0,
+      "is_ghost": false,
+      "abgerechnet": 0.0,
+      "leistung_geprueft": null
+    },
+    {
+      "lws": "LWS-95095",
+      "address": "Schleistraße 3, 38120 Braunschweig",
+      "lage": "1. Obergeschoss rechts",
+      "bauleiter": "Reinhard Bartsch",
+      "start": "02.03.2027",
+      "ende": "22.03.2027",
+      "amount": 13216.52,
+      "fortschritt": 0,
+      "status": "Veröffentlicht",
+      "abgeschlossen": false,
+      "baustopp": false,
+      "baustopp_start": null,
+      "baustopp_ende": null,
+      "leo_url": "https://leo-pro.de/index.php?q=0tg2F0%2BIXvbUEhqT6at0dDFGbDVnZWh5NllEQVRCMlFJejVEcVdMR2xOaU1kWklZVGIwNjVkQ1U5Nmd6S0poM21FdklIWWhRNmxYTnMxU1Y%3D",
+      "has_mangel": false,
+      "archiv_mangel_count": 0,
+      "is_ghost": false,
+      "abgerechnet": 0.0,
+      "leistung_geprueft": null
+    },
+    {
+      "lws": "LWS-95098",
+      "address": "Warnowstraße 2, 38120 Braunschweig",
+      "lage": "3. Obergeschoss rechts",
+      "bauleiter": "Reinhard Bartsch",
+      "start": "02.02.2027",
+      "ende": "22.02.2027",
+      "amount": 19107.38,
+      "fortschritt": 0,
+      "status": "Entwurf",
+      "abgeschlossen": false,
+      "baustopp": false,
+      "baustopp_start": null,
+      "baustopp_ende": null,
+      "leo_url": null,
       "has_mangel": false,
       "archiv_mangel_count": 0,
       "is_ghost": false,
@@ -125924,34 +125921,9 @@
   },
   "pending_maengel": [
     {
-      "lws": "LWS-94396",
-      "leg": "LEG-170100-0",
-      "due": "16.12.2026"
-    },
-    {
-      "lws": "LWS-92307",
-      "leg": "LEG-166580-0",
-      "due": "17.12.2026"
-    },
-    {
-      "lws": "LWS-91192",
-      "leg": "LEG-165982-0",
-      "due": "17.12.2026"
-    },
-    {
-      "lws": "LWS-92521",
-      "leg": "LEG-168350-0",
-      "due": "18.12.2026"
-    },
-    {
-      "lws": "LWS-92190",
-      "leg": "LEG-167713-0",
-      "due": "18.12.2026"
-    },
-    {
-      "lws": "LWS-86660",
-      "leg": "LEG-160171-0",
-      "due": "18.12.2026"
+      "lws": "LWS-84687",
+      "leg": "LEG-157362-0",
+      "due": "19.12.2026"
     }
   ],
   "nachtraege": [
@@ -127016,18 +126988,27 @@
       "gewerk": "Maler",
       "description_de": "2 Zi-Whg mit Küche-Diele-Bad 50 m² - Wiederholungs-/Sauberkeitsanstrich Wand. Deckenden Anstrich (1-fach) auf tapezierter Wandfläche oder Putz-Wandfläche herstellen, ODER Sauberkeitsanstrich (weiss pigmentierte Grundierung) auf vorbereiteter Wandfläche. Ausführungen entsprechend Fabrikatsliste und Qualitätshandbuch, in fertiger Arbeit, einschl. Entsorgung des anfallenden Schutts.",
       "first_seen": "2026-12-16"
+    },
+    {
+      "lws": "LWS-93435",
+      "leg": "LEG-169512-0",
+      "due": "19.12.2026",
+      "position_code": "06.08.02.0010",
+      "gewerk": "Elektro",
+      "description_de": "Vorhandenen Durchlauferhitzer demontieren, Anschlusse sichern und nach Neuverfliesung erneute Montage mit Erneuerung der erforderlichen Dichtungen",
+      "first_seen": "2026-12-17"
     }
   ],
   "position_kpi": {
-    "angenommen": 4098,
-    "nicht angenommen": 6,
+    "angenommen": 4005,
+    "nicht angenommen": 27,
     "neuer Nachtrag": 0,
-    "abgeschlossen": 182,
+    "abgeschlossen": 131,
     "Annahme überfällig": 6,
-    "Fertigstellung überfällig": 60,
-    "fehlende Dokumente": 2,
+    "Fertigstellung überfällig": 58,
+    "fehlende Dokumente": 0,
     "abgelehnt": 4,
-    "nicht durchführbar": 306
+    "nicht durchführbar": 307
   },
   "handover": {
     "LWS-81223": {
@@ -127682,6 +127663,26 @@
     }
   },
   "chat": [
+    {
+      "id": "608373",
+      "lws": "LWS-84687",
+      "from": "LWS Plus GmbH",
+      "message": "Hier bitte den Mangel beseitigen Kontaktdaten habe ich an Marian geschickt",
+      "address": "Lüneburger Ring 18",
+      "date": "17.12.2026 10:26",
+      "tag": "mangel",
+      "seen_at": "2026-12-17"
+    },
+    {
+      "id": "713801",
+      "lws": "LWS-94917",
+      "from": "LWS Plus GmbH",
+      "message": "Danke! :)",
+      "address": "Stettiner Straße 12",
+      "date": "17.12.2026 09:39",
+      "tag": "sonstiges",
+      "seen_at": "2026-12-17"
+    },
     {
       "id": "713352",
       "lws": "LWS-94858",
@@ -130661,278 +130662,10 @@
       "date": "25.09.2026 12:02",
       "tag": "neuer_auftrag",
       "seen_at": "2026-09-25"
-    },
-    {
-      "id": "587775",
-      "lws": "LWS-82226",
-      "from": "LWS Plus GmbH",
-      "message": "hallo zusammen, Auftrag wird storniert",
-      "address": "Berliner Straße 17",
-      "date": "25.09.2026 09:08",
-      "tag": "storniert",
-      "seen_at": "2026-09-25"
-    },
-    {
-      "id": "539835",
-      "lws": "LWS-76091",
-      "from": "LWS Plus GmbH",
-      "message": "Achtung Auftrag wird Storniert.",
-      "address": "Hildesheimer Straße 141",
-      "date": "25.09.2026 09:05",
-      "tag": "storniert",
-      "seen_at": "2026-09-25"
     }
   ],
   "chat_unread": 5542,
   "change_log": [
-    {
-      "lws": "LWS-90343",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "13.11.2026",
-      "to": "05.10.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-90343",
-      "field": "start",
-      "label": "Ausführungsbeginn",
-      "from": "12.10.2026",
-      "to": "28.09.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-91196",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "17.11.2026",
-      "to": "02.04.2027",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-91196",
-      "field": "start",
-      "label": "Ausführungsbeginn",
-      "from": "16.11.2026",
-      "to": "01.04.2027",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-91341",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "20.11.2026",
-      "to": "04.12.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-90672",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "09.11.2026",
-      "to": "29.09.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-90672",
-      "field": "start",
-      "label": "Ausführungsbeginn",
-      "from": "08.09.2026",
-      "to": "11.09.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-92307",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "20.11.2026",
-      "to": "26.11.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-90890",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "20.11.2026",
-      "to": "04.12.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-92536",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "10.11.2026",
-      "to": "09.11.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-92536",
-      "field": "start",
-      "label": "Ausführungsbeginn",
-      "from": "01.11.2026",
-      "to": "02.11.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-92696",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "05.11.2026",
-      "to": "04.11.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-92918",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "20.11.2026",
-      "to": "18.12.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-93975",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "02.12.2026",
-      "to": "25.11.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-93975",
-      "field": "start",
-      "label": "Ausführungsbeginn",
-      "from": "18.11.2026",
-      "to": "25.11.2026",
-      "at": "2026-11-24T15:57:38.689266+00:00"
-    },
-    {
-      "lws": "LWS-85221",
-      "field": "amount",
-      "label": "Auftragsvolumen",
-      "from": 5118.66,
-      "to": 5195.44,
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-86258",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "20.11.2026",
-      "to": "06.11.2026",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-86856",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "20.11.2026",
-      "to": "13.11.2026",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-87750",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "09.11.2026",
-      "to": "07.11.2026",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-89057",
-      "field": "ende",
-      "label": "Fertigstellung",
-      "from": "18.12.2026",
-      "to": "19.03.2027",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-89057",
-      "field": "start",
-      "label": "Ausführungsbeginn",
-      "from": "30.11.2026",
-      "to": "01.03.2027",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-89605",
-      "field": "status",
-      "label": "Status",
-      "from": "Veröffentlicht",
-      "to": "Beendet",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-90027",
-      "field": "amount",
-      "label": "Auftragsvolumen",
-      "from": 19019.48,
-      "to": 20035.53,
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-90028",
-      "field": "amount",
-      "label": "Auftragsvolumen",
-      "from": 12384.6,
-      "to": 12055.73,
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-90343",
-      "field": "status",
-      "label": "Status",
-      "from": "Vollständig abgeschlossen",
-      "to": "Beendet",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-90752",
-      "field": "status",
-      "label": "Status",
-      "from": "Vollständig abgeschlossen",
-      "to": "Beendet",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-90947",
-      "field": "amount",
-      "label": "Auftragsvolumen",
-      "from": 20269.17,
-      "to": 20860.18,
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-90867",
-      "field": "start",
-      "label": "Ausführungsbeginn",
-      "from": "09.11.2026",
-      "to": "06.11.2026",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-91196",
-      "field": "status",
-      "label": "Status",
-      "from": "Vollständig abgeschlossen",
-      "to": "Beendet",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-91341",
-      "field": "status",
-      "label": "Status",
-      "from": "Vollständig abgeschlossen",
-      "to": "Beendet",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
-    {
-      "lws": "LWS-90672",
-      "field": "status",
-      "label": "Status",
-      "from": "Vollständig abgeschlossen",
-      "to": "Beendet",
-      "at": "2026-11-25T15:43:58.199225+00:00"
-    },
     {
       "lws": "LWS-92161",
       "field": "start",
@@ -134684,6 +134417,254 @@
       "from": "11.12.2026",
       "to": "18.12.2026",
       "at": "2026-12-16T16:01:38.775148+00:00"
+    },
+    {
+      "lws": "LWS-88946",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "06.11.2026",
+      "to": "14.08.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-88946",
+      "field": "start",
+      "label": "Ausführungsbeginn",
+      "from": "21.09.2026",
+      "to": "31.07.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-88946",
+      "field": "status",
+      "label": "Status",
+      "from": "Veröffentlicht",
+      "to": "Vollständig abgeschlossen",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-89695",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "11.09.2026",
+      "to": "08.09.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-89695",
+      "field": "start",
+      "label": "Ausführungsbeginn",
+      "from": "17.08.2026",
+      "to": "24.08.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-90277",
+      "field": "status",
+      "label": "Status",
+      "from": "Vollständig abgeschlossen",
+      "to": "Beendet",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-90857",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "18.12.2026",
+      "to": "28.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-90733",
+      "field": "amount",
+      "label": "Auftragsvolumen",
+      "from": 968.32,
+      "to": 2620.74,
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-90994",
+      "field": "status",
+      "label": "Status",
+      "from": "Vollständig abgeschlossen",
+      "to": "Beendet",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-91193",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "24.11.2026",
+      "to": "20.10.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-91193",
+      "field": "status",
+      "label": "Status",
+      "from": "Veröffentlicht",
+      "to": "Vollständig abgeschlossen",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-91337",
+      "field": "amount",
+      "label": "Auftragsvolumen",
+      "from": 2216.27,
+      "to": 2424.41,
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-91386",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "29.12.2026",
+      "to": "09.01.2027",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-91604",
+      "field": "amount",
+      "label": "Auftragsvolumen",
+      "from": 16048.06,
+      "to": 17672.53,
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-91872",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "17.12.2026",
+      "to": "21.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-92078",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "12.12.2026",
+      "to": "22.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-92074",
+      "field": "status",
+      "label": "Status",
+      "from": "Veröffentlicht",
+      "to": "Vollständig abgeschlossen",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-92232",
+      "field": "status",
+      "label": "Status",
+      "from": "Vollständig abgeschlossen",
+      "to": "Beendet",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-92206",
+      "field": "status",
+      "label": "Status",
+      "from": "Veröffentlicht",
+      "to": "Vollständig abgeschlossen",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-92523",
+      "field": "status",
+      "label": "Status",
+      "from": "Veröffentlicht",
+      "to": "Vollständig abgeschlossen",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-92701",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "18.12.2026",
+      "to": "22.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-93059",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "30.11.2026",
+      "to": "01.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-93059",
+      "field": "start",
+      "label": "Ausführungsbeginn",
+      "from": "19.11.2026",
+      "to": "01.11.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-93059",
+      "field": "status",
+      "label": "Status",
+      "from": "Veröffentlicht",
+      "to": "Vollständig abgeschlossen",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-93531",
+      "field": "status",
+      "label": "Status",
+      "from": "Veröffentlicht",
+      "to": "Vollständig abgeschlossen",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-93629",
+      "field": "amount",
+      "label": "Auftragsvolumen",
+      "from": 22117.57,
+      "to": 22164.62,
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-93978",
+      "field": "amount",
+      "label": "Auftragsvolumen",
+      "from": 21255.85,
+      "to": 21464.97,
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-94341",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "19.12.2026",
+      "to": "18.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-93983",
+      "field": "amount",
+      "label": "Auftragsvolumen",
+      "from": 22722.29,
+      "to": 22911.05,
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-94517",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "16.12.2026",
+      "to": "30.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
+    },
+    {
+      "lws": "LWS-94686",
+      "field": "ende",
+      "label": "Fertigstellung",
+      "from": "18.12.2026",
+      "to": "30.12.2026",
+      "at": "2026-12-17T12:29:21.148569+00:00"
     }
   ],
   "bzp": {
