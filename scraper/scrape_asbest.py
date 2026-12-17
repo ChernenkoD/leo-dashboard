@@ -37,7 +37,8 @@ OPEN_ST = {"angenommen", "beauftragt", "offen", "neu", "Nachtrag", "in Prüfung"
 
 
 def asbest_pos(pos):
-    return [p for p in pos or [] if p.get("aktiv") and (p.get("kategorie") in ASB_KAT or "asbest" in (p.get("text") or "").lower())]
+    return [p for p in pos or [] if p.get("aktiv") and ("asbest" in (p.get("text") or "").lower()
+            or p.get("kategorie") in ("Probenahme", "Asbest Boden (Floor-Flex + Kleber)", "Spachtelmasse / Kleber"))]
 
 RE_TERMIN = re.compile(r"<td[^>]*>\s*([^<]{2,60}?)\s*\(i\)\s*</td>\s*<td[^>]*>([^<]*)</td>", re.I)
 RE_ABSCHL = re.compile(r"([A-Za-zÄÖÜäöüß/\- ]{2,40}?)\s*\(i\)\s*abschlie(?:ß|ss)en", re.I)
