@@ -29,6 +29,15 @@ import kurztext_parser
 
 DATA_FILE = "../data.json"
 OUT_FILE = "../asbest.json"
+SCAN_FILE = "../positionen_scan.json"   # Positionen aller übrigen aktiven Projekte (Cache)
+SCAN_MAX_AGE = timedelta(days=3)
+SCAN_MAX_NEW = 70                       # je Lauf höchstens so viele PDFs nachladen
+ASB_KAT = {"Probenahme", "Asbest Boden (Floor-Flex + Kleber)", "Spachtelmasse / Kleber", "Asbest sonstiges"}
+OPEN_ST = {"angenommen", "beauftragt", "offen", "neu", "Nachtrag", "in Prüfung", None}
+
+
+def asbest_pos(pos):
+    return [p for p in pos or [] if p.get("aktiv") and (p.get("kategorie") in ASB_KAT or "asbest" in (p.get("text") or "").lower())]
 
 RE_TERMIN = re.compile(r"<td[^>]*>\s*([^<]{2,60}?)\s*\(i\)\s*</td>\s*<td[^>]*>([^<]*)</td>", re.I)
 RE_ABSCHL = re.compile(r"([A-Za-zÄÖÜäöüß/\- ]{2,40}?)\s*\(i\)\s*abschlie(?:ß|ss)en", re.I)
@@ -119,6 +128,8 @@ def main():
         print("Нет проектов в data.json — выходим, asbest.json не трогаем")
         return
 
+    scan = load_json(SCAN_FILE, {})
+    n_scan = 0
     prev = load_json(OUT_FILE, {})
     items = prev.get("items", {})
     stamp = now_iso()
@@ -160,8 +171,30 @@ def main():
 
             asb = [t for t in termine if is_asbest(t["gewerk"])]
             asb_offen = [o for o in offen if is_asbest(o)]
-            if not asb and not asb_offen and lws not in items:
-                continue
+            quelle = "termin"
+            if not asb and not asb_offen and (lws not in items or items[lws].get("quelle") == "positionen"):
+                # kein Asbest-Termin: Positionen prüfen (Asbest nur als Position, z. B. Fensterbänke, Kleber)
+                sc = scan.get(lws) or {}
+                fresh = False
+                try:
+                    fresh = datetime.fromisoformat(sc.get("at", "")) > datetime.now(timezone.utc) - SCAN_MAX_AGE
+                except Exception:
+                    pass
+                if not fresh and n_scan < SCAN_MAX_NEW:
+                    try:
+                        pos, err = fetch_positionen(context, page, pr["leo_url"], raw)
+                        if pos is not None:
+                            sc = {"at": stamp, "pos": pos}
+                            scan[lws] = sc
+                        n_scan += 1
+                    except Exception as e:
+                        print(f"  {lws}: Positionen-Scan {e}", file=sys.stderr)
+                ap = asbest_pos(sc.get("pos"))
+                if not ap:
+                    items.pop(lws, None) if lws in items and items[lws].get("quelle") == "positionen" else None
+                    continue
+                quelle = "positionen"
+                asb_offen = ["Asbest (Position)"] if any(p.get("status") in OPEN_ST for p in ap) else []
 
             it = items.get(lws, {"lws": lws, "first_seen": stamp})
             date = None
@@ -183,11 +216,16 @@ def main():
                 "asbest_termin": date,
                 "offen_in_leo": asb_offen,
                 "asbest_offen": any(o.lower().startswith("asbest") for o in asb_offen),
+                "quelle": quelle,
                 "in_leo_active": True,
                 "last_seen": stamp,
             })
             items[lws] = it
 
+            if quelle == "positionen":
+                it["positionen"] = scan[lws]["pos"]
+                it["positionen_at"] = scan[lws]["at"]
+                continue
             # Positionen mit Preisen — höchstens einmal pro ~20 h je Objekt
             last = it.get("positionen_at")
             stale = True
@@ -219,12 +257,15 @@ def main():
     if ok == 0:
         print("Ни одной карточки не прочитано — asbest.json не перезаписываю", file=sys.stderr)
         sys.exit(1)
+    with open(SCAN_FILE, "w", encoding="utf-8") as f:
+        json.dump({k: v for k, v in scan.items() if k in active_lws}, f, ensure_ascii=False)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     n_open = sum(1 for i in items.values() if i.get("in_leo_active") and i.get("asbest_offen"))
     n_err = sum(1 for i in items.values() if i.get("positionen_err"))
     print(f"Готово: прочитано {ok}, ошибок {fail}, асбест-объектов {len(items)}, открыт асбест {n_open}, "
-          f"позиции обновлены {n_pos}, без позиций {n_err}")
+          f"позиции обновлены {n_pos}, без позиций {n_err}, скан позиций {n_scan}/{len(scan)}, "
+          f"асбест только в позициях {sum(1 for i in items.values() if i.get('quelle') == 'positionen')}")
 
 
 if __name__ == "__main__":

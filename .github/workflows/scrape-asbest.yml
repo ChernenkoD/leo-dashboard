@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "leo-bot"
           git config user.email "leo-bot@users.noreply.github.com"
-          git add asbest.json || true
+          git add asbest.json positionen_scan.json || true
           if git diff --cached --quiet; then
             echo "Нечего коммитить"
             exit 0
