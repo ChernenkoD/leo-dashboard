@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T13:05:25.588123+00:00",
+ "updatedAt": "2026-12-17T15:20:25.268276+00:00",
  "checked": 186,
  "failed": 0,
  "items": {
@@ -24,7 +24,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -810,7 +810,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-81616": {
    "lws": "LWS-81616",
@@ -835,7 +836,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -1587,7 +1588,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-86594": {
    "lws": "LWS-86594",
@@ -1610,8 +1612,9 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
-   "positionen_err": "kein PDF-Link"
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
+   "positionen_err": "Timeout 25000ms exceeded.",
+   "quelle": "termin"
   },
   "LWS-88845": {
    "lws": "LWS-88845",
@@ -1634,7 +1637,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -2266,8 +2269,9 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-17T13:05:25.588123+00:00",
-   "positionen_err": null
+   "positionen_at": "2026-12-17T15:20:25.268276+00:00",
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-89751": {
    "lws": "LWS-89751",
@@ -2290,7 +2294,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -3297,7 +3301,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-90027": {
    "lws": "LWS-90027",
@@ -5180,7 +5185,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -6408,7 +6413,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91092": {
    "lws": "LWS-91092",
@@ -6433,7 +6439,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -7338,7 +7344,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91189": {
    "lws": "LWS-91189",
@@ -7363,7 +7370,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -8149,7 +8156,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91191": {
    "lws": "LWS-91191",
@@ -8174,7 +8182,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -9011,7 +9019,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91192": {
    "lws": "LWS-91192",
@@ -10955,7 +10964,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -11962,7 +11971,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91542": {
    "lws": "LWS-91542",
@@ -11987,7 +11997,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -12399,7 +12409,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91604": {
    "lws": "LWS-91604",
@@ -12424,7 +12435,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -13227,7 +13238,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91866": {
    "lws": "LWS-91866",
@@ -13247,7 +13259,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -14050,7 +14062,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91944": {
    "lws": "LWS-91944",
@@ -14073,7 +14086,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -14876,7 +14889,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91945": {
    "lws": "LWS-91945",
@@ -14905,7 +14919,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -15555,7 +15569,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-91946": {
    "lws": "LWS-91946",
@@ -15580,7 +15595,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -16162,7 +16177,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-92205": {
    "lws": "LWS-92205",
@@ -16187,7 +16203,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -16786,7 +16802,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-92843": {
    "lws": "LWS-92843",
@@ -16811,7 +16828,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -17478,7 +17495,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-92742": {
    "lws": "LWS-92742",
@@ -17503,7 +17521,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -18068,7 +18086,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93530": {
    "lws": "LWS-93530",
@@ -18093,7 +18112,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -19049,7 +19068,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93528": {
    "lws": "LWS-93528",
@@ -19082,7 +19102,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -19766,7 +19786,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93764": {
    "lws": "LWS-93764",
@@ -19791,7 +19812,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -20492,7 +20513,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93881": {
    "lws": "LWS-93881",
@@ -20517,7 +20539,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -21014,7 +21036,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93966": {
    "lws": "LWS-93966",
@@ -21039,7 +21062,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -21961,7 +21984,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93965": {
    "lws": "LWS-93965",
@@ -21986,7 +22010,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -22551,7 +22575,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93969": {
    "lws": "LWS-93969",
@@ -22576,7 +22601,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -23260,7 +23285,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-94458": {
    "lws": "LWS-94458",
@@ -23285,7 +23311,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -23884,7 +23910,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-94380": {
    "lws": "LWS-94380",
@@ -23909,7 +23936,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -24780,7 +24807,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93979": {
    "lws": "LWS-93979",
@@ -24805,7 +24833,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -25540,7 +25568,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-94748": {
    "lws": "LWS-94748",
@@ -25569,7 +25598,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -26304,7 +26333,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-94750": {
    "lws": "LWS-94750",
@@ -26329,7 +26359,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -26877,7 +26907,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-94800": {
    "lws": "LWS-94800",
@@ -26902,7 +26933,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -27535,7 +27566,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-94825": {
    "lws": "LWS-94825",
@@ -27560,7 +27592,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -27955,7 +27987,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-93980": {
    "lws": "LWS-93980",
@@ -27975,7 +28008,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -28829,7 +28862,8 @@
     }
    ],
    "positionen_at": "2026-12-16T23:28:56.483264+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
   },
   "LWS-95095": {
    "lws": "LWS-95095",
@@ -28854,7 +28888,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-17T13:05:25.588123+00:00",
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -29368,7 +29402,1586 @@
     }
    ],
    "positionen_at": "2026-12-17T13:05:25.588123+00:00",
-   "positionen_err": null
+   "positionen_err": null,
+   "quelle": "termin"
+  },
+  "LWS-91376": {
+   "lws": "LWS-91376",
+   "first_seen": "2026-12-17T15:20:25.268276+00:00",
+   "address": "Eiderstraße 23, 38120 Braunschweig",
+   "lage": "6. Obergeschoss links",
+   "bauleiter": "Reinhard Bartsch",
+   "start": "01.12.2026",
+   "ende": "21.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=jAefGVCKttCzxmtsLUiYQ2trTmZwMk9USEFEbk4ycCszYTZuWitRQjE2WC9YajdFTXFBUU9vR25odXI2OUpMRWVuTDlKeXNYMzhmZWFkaFk%3D",
+   "termine": [],
+   "asbest_termin": null,
+   "offen_in_leo": [
+    "Asbest (Position)"
+   ],
+   "asbest_offen": true,
+   "quelle": "positionen",
+   "in_leo_active": true,
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
+   "positionen": [
+    {
+     "nr": 1,
+     "code": "06.08.01.0200",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 160.9,
+     "gp": 160.9,
+     "status": "angenommen",
+     "text": "E-Check (Wohnung) komplett (Gewerkecluster x8.0)",
+     "bereich": "Wohnung",
+     "gewerk": "Elektro",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 2,
+     "code": "06.08.02.0390",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 733.24,
+     "gp": 733.24,
+     "status": "angenommen",
+     "text": "Unterverteilung 4-reihig (Mehrraum-Whg.) Erneuerung (Gewerkecluster x8.1)",
+     "bereich": "Wohnung",
+     "gewerk": "Elektro",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 3,
+     "code": "06.01.01.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 1265.08,
+     "gp": 1265.08,
+     "status": "angenommen",
+     "text": "Erneuerung Gäste-WC, Stand-WC mit Zuleit. (Gewerkecluster x1.0)",
+     "bereich": "WC",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 4,
+     "code": "06.01.01.0720",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 67.65,
+     "gp": 67.65,
+     "status": "angenommen",
+     "text": "Lüftungsgitter erneuern (Wand), (Gewerkecluster x1.2)",
+     "bereich": "WC",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 5,
+     "code": "06.01.01.0490",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 0.5,
+     "einheit": "Stk",
+     "ep": 326.4,
+     "gp": 163.2,
+     "status": "angenommen",
+     "text": "Spültischanschluss erstellen (Gewerkecluster x1.2)",
+     "bereich": "Küche",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 6,
+     "code": "06.01.01.0510",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 0.5,
+     "einheit": "Stk",
+     "ep": 346.63,
+     "gp": 173.32,
+     "status": "angenommen",
+     "text": "Spültisch-Abwasseranschluss erstellen (Gewerkecluster x1.2)",
+     "bereich": "Küche",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 7,
+     "code": "06.01.01.0720",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 67.65,
+     "gp": 67.65,
+     "status": "angenommen",
+     "text": "Lüftungsgitter erneuern (Wand), (Gewerkecluster x1.2)",
+     "bereich": "Küche",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 8,
+     "code": "06.01.01.0015",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 2271.82,
+     "gp": 2271.82,
+     "status": "angenommen",
+     "text": "Baderneuerung, m. Badewanne u. Zuleit, ohne WC (französ. Bad), (Gewerkecluster x1.0)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 9,
+     "code": "06.01.01.0316",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 340.7,
+     "gp": 340.7,
+     "status": "angenommen",
+     "text": "Modulblock für Wasserzähler (doppelt), (Gewerkecluster x1.3)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 10,
+     "code": "06.01.01.0400",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 78.1,
+     "gp": 78.1,
+     "status": "angenommen",
+     "text": "Wandstange, mit Gleiter, 600 mm (Gewerkecluster x1.3)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 11,
+     "code": "06.01.02.0040",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 148.37,
+     "gp": 148.37,
+     "status": "angenommen",
+     "text": "Heizkörper demontieren, lagern und neu montieren (Gewerkecluster x1.2)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 12,
+     "code": "06.04.01.0010",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.14,
+     "einheit": "psch",
+     "ep": 249.39,
+     "gp": 284.3,
+     "status": "angenommen",
+     "text": "WC bis 2 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.2)",
+     "bereich": "WC",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 13,
+     "code": "06.04.02.0010",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.14,
+     "einheit": "psch",
+     "ep": 948.34,
+     "gp": 1081.11,
+     "status": "angenommen",
+     "text": "WC bis 2 m2 - Wandfliesen - H ca 1,5m (Gewerkecluster x4.1)",
+     "bereich": "WC",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 14,
+     "code": "06.04.04.0140",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 125.35,
+     "gp": 125.35,
+     "status": "angenommen",
+     "text": "Badewanne einmauern (Gewerkecluster x4.2)",
+     "bereich": "Bad",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 15,
+     "code": "06.04.01.0030",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 721.75,
+     "gp": 721.75,
+     "status": "angenommen",
+     "text": "Bad bis 5 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.0)",
+     "bereich": "Bad",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 16,
+     "code": "06.04.02.0035",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 1577.83,
+     "gp": 1577.83,
+     "status": "storniert",
+     "text": "Bad bis 5 m2 - Teilverfliesung Wandfläche (Gewerkecluster x4.0)",
+     "bereich": "Bad",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": false
+    },
+    {
+     "nr": 17,
+     "code": "06.03.03.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 7.5,
+     "einheit": "psch",
+     "ep": 99.89,
+     "gp": 749.18,
+     "status": "angenommen",
+     "text": "Türelement lackieren (Einzeltür), Kinderzimmer, (Gewerkecluster x3.2) Küche, Schlafzimmer, WC",
+     "bereich": "Bad,",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 18,
+     "code": "06.03.03.0130",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 48.73,
+     "gp": 48.73,
+     "status": "angenommen",
+     "text": "WE-Tür Innenseite lackieren (Gewerkecluster x3.2)",
+     "bereich": "Eingangsflur",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 19,
+     "code": "06.03.05.0080",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 28.74,
+     "gp": 28.74,
+     "status": "angenommen",
+     "text": "Schimmelpilzbefall -Stockflecken- entfernen bis 3,0 m² (Gewerkecluster x3.6)",
+     "bereich": "Bad",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 20,
+     "code": "06.03.01.0340",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "psch",
+     "ep": 36.55,
+     "gp": 73.1,
+     "status": "angenommen",
+     "text": "Bad/WC >2 bis 5 m2 - Deckentapete entfernen (auch mehrlagig, bis 3 Lagen) (Gewerkecluster x3.2)",
+     "bereich": "Bad, WC",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 21,
+     "code": "06.03.01.0470",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 246.35,
+     "gp": 246.35,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad >80-90 m² - Wiederholungsanstrich Decke (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 22,
+     "code": "06.03.01.0660",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "psch",
+     "ep": 152.28,
+     "gp": 304.56,
+     "status": "angenommen",
+     "text": "Bad/WC >2 bis 5 m2 - Decke reinigen, grundieren, vollflächig Q3 spachteln, streichen (Gewerkecluster x3.2)",
+     "bereich": "Bad, WC",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 23,
+     "code": "06.03.02.0080",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 695.31,
+     "gp": 695.31,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad >80-90 m² (Wandtapete entfernen), (Gewerkecluster x3.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 24,
+     "code": "06.03.02.0240",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 615.87,
+     "gp": 615.87,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad >80-90 m² Wiederholungs-/Sauberkeitsanstrich Wand (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 25,
+     "code": "06.03.02.0430",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "psch",
+     "ep": 243.65,
+     "gp": 487.3,
+     "status": "angenommen",
+     "text": "Bad/WC >2 bis 5 m2 - Wand grundieren, vollflächig Q3 spachteln, streichen (Gewerkecluster x3.2)",
+     "bereich": "Bad, WC",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 26,
+     "code": "06.03.02.0630",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 105.92,
+     "gp": 105.92,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad >80 bis 90 m² (Kleinputzflächen), (Gewerkecluster x3.4)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 27,
+     "code": "06.03.04.0140",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 242.7,
+     "gp": 242.7,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad >80-90 m² (Heizkörper+Rohre lackieren), (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 28,
+     "code": "06.03.02.0240",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 0.8,
+     "einheit": "psch",
+     "ep": 615.87,
+     "gp": 492.7,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad >80-90 m² Wiederholungs-/Sauberkeitsanstrich Wand (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 29,
+     "code": "06.06.01.0050",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "Stk",
+     "ep": 17.94,
+     "gp": 35.88,
+     "status": "angenommen",
+     "text": "Drückergarnitur Langschild-/Rosetten- Ausführung erneuern (Gewerkecluster x6.0)",
+     "bereich": "Bad, WC",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 30,
+     "code": "06.06.01.0060",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "Stk",
+     "ep": 19.73,
+     "gp": 39.46,
+     "status": "angenommen",
+     "text": "Zimmertüre Buntbartschloss erneuern (Gewerkecluster x6.2)",
+     "bereich": "Bad, WC",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 31,
+     "code": "06.06.01.0220",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 5.0,
+     "einheit": "Stk",
+     "ep": 20.53,
+     "gp": 102.65,
+     "status": "angenommen",
+     "text": "Tür gang- u. schließbar machen (Innentür, Kinderzimmer, Einzelelement), (Gewerkecluster x6.2) Küche, Schlafzimmer, WC",
+     "bereich": "Bad,",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 32,
+     "code": "06.06.01.0230",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 24.63,
+     "gp": 24.63,
+     "status": "angenommen",
+     "text": "WE-Tür gang- u. schließbar machen (Einzelelement), (Gewerkecluster x6.2)",
+     "bereich": "Eingangsflur",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 33,
+     "code": "06.06.02.0040",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 146.62,
+     "gp": 146.62,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad / Fenster gang- u. schließbar machen (Gewerkecluster x6.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 34,
+     "code": "06.02.01.0070",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 245.63,
+     "gp": 245.63,
+     "status": "angenommen",
+     "text": "Reinigung einer Leerwohnung >80-90 m² (Gewerkecluster x2.0)",
+     "bereich": "Wohnung",
+     "gewerk": "Maurer",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 35,
+     "code": "06.99.99.0001",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 80.0,
+     "gp": 80.0,
+     "status": "angenommen",
+     "text": "• Lieferung und Montage eines zusätzlichen 4-poligen Fehlerstromschutzschalters (FI/RCD) 63 A / 30 mA",
+     "bereich": "Wohnung",
+     "gewerk": "Sonstige",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 36,
+     "code": "06.08.02.0340",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 4.0,
+     "einheit": "Stk",
+     "ep": 13.52,
+     "gp": 54.08,
+     "status": "angenommen",
+     "text": "Entfernung von elektr. Mietereigentum gsflur (Gewerkecluster x8.1)",
+     "bereich": "Bad/wc/Flur/ankan",
+     "gewerk": "Elektro",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 37,
+     "code": "06.04.02.0030",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 1905.29,
+     "gp": 1905.29,
+     "status": "angenommen",
+     "text": "Bad bis 5 m2 - Wandfliesen H ca 1,5m / Nassbereich 2,1m (Gewerkecluster x4.1)",
+     "bereich": "Bad",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 38,
+     "code": "06.03.03.0100",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 52.4,
+     "gp": 52.4,
+     "status": "angenommen",
+     "text": "Holz-/ Stahlzarge lackieren (Einzelzarge). (Gewerkecluster x3.2)",
+     "bereich": "Flur",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 39,
+     "code": "06.03.03.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.5,
+     "einheit": "psch",
+     "ep": 99.89,
+     "gp": 149.84,
+     "status": "angenommen",
+     "text": "Türelement lackieren (Einzeltür), (Gewerkecluster x3.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 40,
+     "code": "06.03.02.0165",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 151.16,
+     "gp": 151.16,
+     "status": "angenommen",
+     "text": "Raum bis 25 m² - Zulage Entfernung Wandtapeten mit Latex-Beschichtung (Gewerkecluster x3.2)",
+     "bereich": "Wz",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 41,
+     "code": "06.03.02.0135",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 3.0,
+     "einheit": "psch",
+     "ep": 85.65,
+     "gp": 256.95,
+     "status": "angenommen",
+     "text": "Raum bis 8 m² - Zulage Entfernung gsflur Wandtapeten mit Latex-Beschichtung (Gewerkecluster x3.2)",
+     "bereich": "Kuche/Flur/ankan",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 42,
+     "code": "06.03.02.0145",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 105.81,
+     "gp": 105.81,
+     "status": "angenommen",
+     "text": "Raum bis 12 m² - Zulage Entfernung Wandtapeten mit Latex-Beschichtung (Gewerkecluster x3.2)",
+     "bereich": "Kizi",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 43,
+     "code": "06.03.02.0155",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 126.97,
+     "gp": 126.97,
+     "status": "angenommen",
+     "text": "Raum bis 18 m² - Zulage Entfernung Wandtapeten mit Latex-Beschichtung (Gewerkecluster x3.2)",
+     "bereich": "Sz",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 44,
+     "code": "06.06.01.0220",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 20.53,
+     "gp": 20.53,
+     "status": "angenommen",
+     "text": "Tür gang- u. schließbar machen (Innentür, Einzelelement), (Gewerkecluster x6.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 45,
+     "code": "06.08.01.0330",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 484.02,
+     "gp": 0.0,
+     "status": "Nachtrag abgelehnt",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad 80-90 m² / Austausch Schaltermaterial (Gewerkecluster x8.1)",
+     "bereich": "Wohnung",
+     "gewerk": "Elektro",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": false
+    },
+    {
+     "nr": 46,
+     "code": "06.05.02.0030",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "Stk",
+     "ep": 60.81,
+     "gp": 121.62,
+     "status": "angenommen",
+     "text": "Öffnungen schließen, bis 1,00 qm (Gewerkecluster x5.1)",
+     "bereich": "Kuche",
+     "gewerk": "Maler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 47,
+     "code": "06.08.01.0330",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 484.02,
+     "gp": 484.02,
+     "status": "angenommen",
+     "text": "4 Zi-Whg mit Küche-Diele-Bad 80-90 m² / Austausch Schaltermaterial (Gewerkecluster x8.1)",
+     "bereich": "Wohnung",
+     "gewerk": "Elektro",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 48,
+     "code": "06.06.02.0260",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "Stk",
+     "ep": 20.88,
+     "gp": 41.76,
+     "status": "angenommen",
+     "text": "Fenstergrif erneuern (Gewerkecluster x6.2)",
+     "bereich": "Wohnzimmer",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 49,
+     "code": "06.99.99.0001",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 70.0,
+     "gp": 70.0,
+     "status": "angenommen",
+     "text": "4 Zi.-Wohnung mit Küche, Diele, Bad bis 100 m² / Beleuchtung (LED)",
+     "bereich": "Wohnung",
+     "gewerk": "Sonstige",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 50,
+     "code": "06.01.01.0740",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 0.35,
+     "einheit": "Stk",
+     "ep": 1157.27,
+     "gp": 405.04,
+     "status": "angenommen",
+     "text": "Zulage für die Strangerneuerung Bad (Gewerkecluster x1.2)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 51,
+     "code": null,
+     "freitext": true,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 295.0,
+     "gp": 295.0,
+     "status": "angenommen",
+     "text": "Asbest rohre",
+     "bereich": "Bad",
+     "gewerk": "Nachtrag/Freitext",
+     "kategorie": "Asbest sonstiges",
+     "unser": true,
+     "aktiv": true
+    }
+   ],
+   "positionen_at": "2026-12-17T15:20:25.268276+00:00"
+  },
+  "LWS-93550": {
+   "lws": "LWS-93550",
+   "first_seen": "2026-12-17T15:20:25.268276+00:00",
+   "address": "Riemer Hof 8, 30853 Langenhagen",
+   "lage": "3. Obergeschoss Mitte",
+   "bauleiter": "Frank Schmidtmann",
+   "start": "25.11.2026",
+   "ende": "23.12.2026",
+   "status": "Veröffentlicht",
+   "baustopp": false,
+   "leo_url": "https://leo-pro.de/index.php?q=Rf5h5T26G0F%2Bj1uxZJC3OTZBbEFmdDhSWTF6WDVPMXNUWTdLZU9RUjBmY3JNTG5QejRlZFFXaHNVTjQ5YmZPVjFpdEdIc1VrRXV1dnhMc0c%3D",
+   "termine": [],
+   "asbest_termin": null,
+   "offen_in_leo": [
+    "Asbest (Position)"
+   ],
+   "asbest_offen": true,
+   "quelle": "positionen",
+   "in_leo_active": true,
+   "last_seen": "2026-12-17T15:20:25.268276+00:00",
+   "positionen": [
+    {
+     "nr": 1,
+     "code": "06.08.02.0230",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 22.21,
+     "gp": 22.21,
+     "status": "angenommen",
+     "text": "Gong (Gewerkecluster x8.1)",
+     "bereich": "Eingangsflur",
+     "gewerk": "Elektro",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 2,
+     "code": "06.08.01.0020",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 2427.76,
+     "gp": 2427.76,
+     "status": "angenommen",
+     "text": "2 Zi.-Wohnung mit Küche, Diele, Bad bis 50 m² / Neuinstallation (Gewerkecluster x8.1)",
+     "bereich": "Wohnung",
+     "gewerk": "Elektro",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 3,
+     "code": "06.01.01.0010",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 2672.72,
+     "gp": 2672.72,
+     "status": "angenommen",
+     "text": "Baderneuerung, m. Badewanne, Stand-WC u. Zuleit. (Gewerkecluster x1.0)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 4,
+     "code": "06.01.01.0316",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 340.7,
+     "gp": 340.7,
+     "status": "storniert",
+     "text": "Modulblock für Wasserzähler (doppelt), (Gewerkecluster x1.3)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": false
+    },
+    {
+     "nr": 5,
+     "code": "06.01.01.0400",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 78.1,
+     "gp": 78.1,
+     "status": "angenommen",
+     "text": "Wandstange, mit Gleiter, 600 mm (Gewerkecluster x1.3)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 6,
+     "code": "06.01.01.0720",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 67.65,
+     "gp": 67.65,
+     "status": "angenommen",
+     "text": "Lüftungsgitter erneuern (Wand), (Gewerkecluster x1.2)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 7,
+     "code": "06.01.02.0040",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 148.37,
+     "gp": 148.37,
+     "status": "angenommen",
+     "text": "Heizkörper demontieren, lagern und neu montieren (Gewerkecluster x1.2)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 8,
+     "code": "06.01.01.0720",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 67.65,
+     "gp": 67.65,
+     "status": "angenommen",
+     "text": "Lüftungsgitter erneuern (Wand), (Gewerkecluster x1.2)",
+     "bereich": "Küche",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 9,
+     "code": "06.04.04.0140",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 125.35,
+     "gp": 125.35,
+     "status": "angenommen",
+     "text": "Badewanne einmauern (Gewerkecluster x4.2)",
+     "bereich": "Bad",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 10,
+     "code": "06.04.01.0040",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 846.09,
+     "gp": 846.09,
+     "status": "angenommen",
+     "text": "Bad bis 6 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.0)",
+     "bereich": "Bad",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 11,
+     "code": "06.04.02.0040",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 2032.56,
+     "gp": 2032.56,
+     "status": "angenommen",
+     "text": "Bad bis 6 m2 - Wandfliesen H ca 1,5m / Nassbereich 2,1m (Gewerkecluster x4.1)",
+     "bereich": "Bad",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 12,
+     "code": "06.04.02.0120",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 3.5,
+     "einheit": "m",
+     "ep": 78.41,
+     "gp": 274.44,
+     "status": "angenommen",
+     "text": "Küche Fliesenspiegel ca. 60 cm hoch (Meterangabe), (Gewerkecluster x4.0)",
+     "bereich": "Küche",
+     "gewerk": "Fliesen",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 13,
+     "code": "06.05.01.0020",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 262.95,
+     "gp": 262.95,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² (Nachputz nach Elektroarb.), (Gewerkecluster x5.0)",
+     "bereich": "Wohnung",
+     "gewerk": "Maler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 14,
+     "code": "06.03.03.0130",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 48.73,
+     "gp": 48.73,
+     "status": "angenommen",
+     "text": "WE-Tür Innenseite lackieren (Gewerkecluster x3.2)",
+     "bereich": "Eingangsflur",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 15,
+     "code": "06.03.04.0250",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 171.31,
+     "gp": 171.31,
+     "status": "angenommen",
+     "text": "Anstrich Abstellschrank 2-fluegelig (beidseitig), (Gewerkecluster x3.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 16,
+     "code": "06.03.01.0250",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 194.92,
+     "gp": 194.92,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² - Deckentapete entfernen (auch mehrlagig, bis 3 Lagen) (Gewerkecluster x3.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 17,
+     "code": "06.03.01.0570",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 510.73,
+     "gp": 510.73,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² (Deckenanstrich entfernen, grundieren, tapezieren, streichen), (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 18,
+     "code": "06.03.02.0020",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 374.08,
+     "gp": 374.08,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² (Wandtapete entfernen), (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 19,
+     "code": "06.03.02.0180",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 360.4,
+     "gp": 360.4,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² Wiederholungs-/Sauberkeitsanstrich Wand (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 20,
+     "code": "06.03.02.0570",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 56.07,
+     "gp": 56.07,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² (Kleinputzflächen), (Gewerkecluster x3.4)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 21,
+     "code": "06.03.04.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 138.68,
+     "gp": 138.68,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad 50 m² (Heizkörper+Rohre lackieren), (Gewerkecluster x3.6)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 22,
+     "code": "06.03.03.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 4.5,
+     "einheit": "psch",
+     "ep": 99.89,
+     "gp": 449.51,
+     "status": "angenommen",
+     "text": "Türelement lackieren (Einzeltür), Schlafzimmer (Gewerkecluster x3.2)",
+     "bereich": "Bad, Küche,",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 23,
+     "code": "06.03.03.0110",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 5.0,
+     "einheit": "psch",
+     "ep": 67.0,
+     "gp": 335.0,
+     "status": "angenommen",
+     "text": "Fenster/-tür lackieren bis 2,5 m² Einzelfläche Wohnzimmer (innen), (Gewerkecluster x3.2)",
+     "bereich": "Schlafzimmer,",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 24,
+     "code": "06.03.04.0230",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 192.51,
+     "gp": 192.51,
+     "status": "angenommen",
+     "text": "Anstrich Trennelement (Raumteiler), (Gewerkecluster x3.5)",
+     "bereich": "Wohnung",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 25,
+     "code": "06.07.03.0020",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 1447.84,
+     "gp": 1447.84,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m² - Laminat verlegen (Gewerkecluster x7.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Boden",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 26,
+     "code": "06.07.05.0150",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 92.08,
+     "gp": 92.08,
+     "status": "angenommen",
+     "text": "2 Zi-Whg mit Küche-Diele-Bad bis 50 m²/Fußleisten entfernen+beiputzen (Gewerkecluster x7.4)",
+     "bereich": "Wohnung",
+     "gewerk": "Boden",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 27,
+     "code": "06.06.01.0100",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 293.19,
+     "gp": 293.19,
+     "status": "angenommen",
+     "text": "Zimmertürelement komplett erneuern (ohne Glasfüllung), (Gewerkecluster x6.0)",
+     "bereich": "Wohnzimmer",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 28,
+     "code": "06.06.03.0040",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 37.54,
+     "gp": 37.54,
+     "status": "angenommen",
+     "text": "Briefkastenschloss erneuern (Gewerkecluster x6.2)",
+     "bereich": "Wohnung",
+     "gewerk": "Tischler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 29,
+     "code": "06.02.01.0030",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 172.02,
+     "gp": 172.02,
+     "status": "angenommen",
+     "text": "Reinigung einer Leerwohnung >40-50 m² (Gewerkecluster x2.0)",
+     "bereich": "Wohnung",
+     "gewerk": "Maurer",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 30,
+     "code": "06.99.99.0001",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 97.0,
+     "gp": 97.0,
+     "status": "angenommen",
+     "text": "4-poligen Fehlerstromschutzschalters",
+     "bereich": "Wohnung",
+     "gewerk": "Sonstige",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 31,
+     "code": "06.99.99.0001",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 54.95,
+     "gp": 54.95,
+     "status": "angenommen",
+     "text": "2 Zi.-Wohnung mit Küche, Diele, Bad bis 60 m² / Beleuchtung (LED) aller Räume",
+     "bereich": "Wohnung",
+     "gewerk": "Sonstige",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 32,
+     "code": "06.99.99.0001",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 32.5,
+     "gp": 32.5,
+     "status": "angenommen",
+     "text": "Schrankgriffe erneuern",
+     "bereich": "Wohnung",
+     "gewerk": "Sonstige",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 33,
+     "code": "06.99.99.0001",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 8.0,
+     "gp": 8.0,
+     "status": "angenommen",
+     "text": "Tür einhängen",
+     "bereich": "Wohnung",
+     "gewerk": "Sonstige",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 34,
+     "code": "06.99.99.0001",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 65.0,
+     "gp": 65.0,
+     "status": "angenommen",
+     "text": "Reinigung der Fensterbänke und Siegel an WE Tür entfernen",
+     "bereich": "Wohnung",
+     "gewerk": "Sonstige",
+     "kategorie": "Asbest sonstiges",
+     "unser": true,
+     "aktiv": true
+    },
+    {
+     "nr": 35,
+     "code": "06.01.02.0020",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 417.8,
+     "gp": 417.8,
+     "status": "angenommen",
+     "text": "Durchlauferhitzer, elektronisch, 18/21/24 kW erneuern (Gewerkecluster x1.1)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 36,
+     "code": "06.01.01.0315",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 229.74,
+     "gp": 229.74,
+     "status": "angenommen",
+     "text": "Modulblock für Wasserzähler (einfach), (Gewerkecluster x1.3)",
+     "bereich": "Bad",
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 37,
+     "code": "06.03.05.0250",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 29.09,
+     "gp": 29.09,
+     "status": "angenommen",
+     "text": "Versiegelung Fugen mit Acryl >5,0 bis 10,0 m (Gewerkecluster x3.1)",
+     "bereich": "Sz",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 38,
+     "code": "06.03.05.0260",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 50.39,
+     "gp": 50.39,
+     "status": "angenommen",
+     "text": "Versiegelung Fugen mit Acryl >10,0 bis 20,0 m (Gewerkecluster x3.2)",
+     "bereich": "Wz",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 39,
+     "code": "06.03.02.0320",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 158.21,
+     "gp": 158.21,
+     "status": "angenommen",
+     "text": "Raum bis 25 m2 Wand Wiederholungs-/Sauberkeitsanstrich 1-fach (Gewerkecluster x3.6)",
+     "bereich": "Wz",
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    }
+   ],
+   "positionen_at": "2026-12-17T15:20:25.268276+00:00"
   }
  }
 }
