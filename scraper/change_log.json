@@ -27438,5 +27438,53 @@
     "from": "17.12.2026",
     "to": "08.01.2027",
     "at": "2026-12-18T11:09:24.762632+00:00"
+  },
+  {
+    "lws": "LWS-91542",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 8099.46,
+    "to": 8252.46,
+    "at": "2026-12-19T11:34:40.495117+00:00"
+  },
+  {
+    "lws": "LWS-91872",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 5829.3,
+    "to": 5342.0,
+    "at": "2026-12-19T11:34:40.495117+00:00"
+  },
+  {
+    "lws": "LWS-92520",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 191.74,
+    "to": 924.98,
+    "at": "2026-12-19T11:34:40.495117+00:00"
+  },
+  {
+    "lws": "LWS-93639",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 18889.89,
+    "to": 16241.4,
+    "at": "2026-12-19T11:34:40.495117+00:00"
+  },
+  {
+    "lws": "LWS-93628",
+    "field": "amount",
+    "label": "Auftragsvolumen",
+    "from": 16265.52,
+    "to": 15799.17,
+    "at": "2026-12-19T11:34:40.495117+00:00"
+  },
+  {
+    "lws": "LWS-95098",
+    "field": "status",
+    "label": "Status",
+    "from": "Entwurf",
+    "to": "Veröffentlicht",
+    "at": "2026-12-19T11:34:40.495117+00:00"
   }
 ]
