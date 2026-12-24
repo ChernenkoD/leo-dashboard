@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T19:58:32.744713+00:00",
- "checked": 172,
+ "updatedAt": "2026-12-24T13:53:33.439187+00:00",
+ "checked": 164,
  "failed": 0,
  "items": {
   "LWS-71530": {
@@ -24,7 +24,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -809,7 +809,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -836,7 +836,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -1587,7 +1587,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -1612,7 +1612,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": "kein PDF-Link",
    "quelle": "termin"
   },
@@ -2294,7 +2294,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -3300,7 +3300,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -6439,7 +6439,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -7343,7 +7343,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -7370,7 +7370,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -8155,7 +8155,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -8182,7 +8182,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -9018,7 +9018,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -10964,7 +10964,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -11247,9 +11247,9 @@
      "einheit": "psch",
      "ep": 48.73,
      "gp": 48.73,
-     "status": "angenommen",
-     "text": "Bad/WC > 5 m2 - Deckentapete entfernen (auch mehrlagig, bis 3 Lagen) (Gewerkecluster x3.2)",
-     "bereich": "Bad",
+     "status": null,
+     "text": "",
+     "bereich": null,
      "gewerk": "Heizung",
      "kategorie": null,
      "unser": false,
@@ -11264,9 +11264,9 @@
      "einheit": "psch",
      "ep": 48.73,
      "gp": 48.73,
-     "status": "angenommen",
-     "text": "Raum bis 8 m2 - Deckentapete entfernen (auch mehrlagig, bis 3 Lagen) (Gewerkecluster x3.2)",
-     "bereich": "Küche",
+     "status": null,
+     "text": "",
+     "bereich": null,
      "gewerk": "Heizung",
      "kategorie": null,
      "unser": false,
@@ -11298,9 +11298,9 @@
      "einheit": "psch",
      "ep": 823.0,
      "gp": 823.0,
-     "status": "angenommen",
-     "text": "4 Zi-Whg mit Küche-Diele-Bad bis 80 m² (Deckenanstrich entfernen, grundieren, tapezieren, streichen), (Gewerkecluster x3.6)",
-     "bereich": "Wohnung",
+     "status": null,
+     "text": "",
+     "bereich": null,
      "gewerk": "Heizung",
      "kategorie": null,
      "unser": false,
@@ -11417,9 +11417,9 @@
      "einheit": "psch",
      "ep": 287.63,
      "gp": 287.63,
-     "status": "angenommen",
-     "text": "Bad/WC > 5 m2 - Wand grundieren, vollflächig Q3 spachteln, streichen (Gewerkecluster x3.2)",
-     "bereich": "Bad",
+     "status": null,
+     "text": "",
+     "bereich": null,
      "gewerk": "Heizung",
      "kategorie": null,
      "unser": false,
@@ -11968,9 +11968,179 @@
      "kategorie": "Asbest Boden (Floor-Flex + Kleber)",
      "unser": true,
      "aktiv": true
+    },
+    {
+     "nr": 60,
+     "code": "06.01.01.0316",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "Stk",
+     "ep": 340.7,
+     "gp": 340.7,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Sanitär",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 61,
+     "code": "06.05.03.0020",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 189.49,
+     "gp": 189.49,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Maler",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 62,
+     "code": "06.03.04.0190",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 46.1,
+     "gp": 46.1,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 63,
+     "code": "06.03.03.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 2.0,
+     "einheit": "psch",
+     "ep": 99.89,
+     "gp": 199.78,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 64,
+     "code": "06.03.03.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 99.89,
+     "gp": 99.89,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 65,
+     "code": "06.03.03.0090",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 99.89,
+     "gp": 99.89,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 66,
+     "code": "06.03.03.0100",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 52.4,
+     "gp": 52.4,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 67,
+     "code": "06.03.01.0200",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 644.93,
+     "gp": 644.93,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 68,
+     "code": null,
+     "freitext": true,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 3.0,
+     "einheit": "Std",
+     "ep": 36.0,
+     "gp": 108.0,
+     "status": null,
+     "text": "",
+     "bereich": null,
+     "gewerk": "Nachtrag/Freitext",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
+    },
+    {
+     "nr": 69,
+     "code": "06.03.01.0290",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 283.24,
+     "gp": 283.24,
+     "status": null,
+     "text": "neuer Nachtrag 3 Zi-Whg mit Küche-Diele-Bad >70-80 m² - Wohnung Deckentapete entfernen (auch mehrlagig, bis 3 Lagen) (Gewerkecluster x3.2)",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -11997,7 +12167,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -12459,7 +12629,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -12486,7 +12656,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -13288,7 +13458,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -13310,7 +13480,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -14112,7 +14282,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -14136,7 +14306,7 @@
    "asbest_termin": "02.11.2026",
    "offen_in_leo": [],
    "asbest_offen": false,
-   "in_leo_active": true,
+   "in_leo_active": false,
    "last_seen": "2026-12-23T19:58:32.744713+00:00",
    "positionen": [
     {
@@ -14970,7 +15140,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -15619,7 +15789,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -15646,7 +15816,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -16227,7 +16397,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -16254,7 +16424,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -16852,7 +17022,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -16879,7 +17049,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -17545,7 +17715,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -17572,7 +17742,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -18136,7 +18306,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -18163,7 +18333,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -19456,9 +19626,26 @@
      "kategorie": null,
      "unser": false,
      "aktiv": true
+    },
+    {
+     "nr": 77,
+     "code": "06.03.02.0165",
+     "freitext": false,
+     "firma": "L.K. Bauservice GmbH",
+     "menge": 1.0,
+     "einheit": "psch",
+     "ep": 151.16,
+     "gp": 151.16,
+     "status": null,
+     "text": "neuer Nachtrag Raum bis 25 m² - Zulage Entfernung Wz Wandtapeten mit Latex-Beschichtung (Gewerkecluster x3.2)",
+     "bereich": null,
+     "gewerk": "Heizung",
+     "kategorie": null,
+     "unser": false,
+     "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -19493,7 +19680,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -20176,7 +20363,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -20203,7 +20390,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -20903,7 +21090,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -20930,7 +21117,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -21426,7 +21613,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -21453,7 +21640,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -22374,7 +22561,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -22401,7 +22588,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -22965,7 +23152,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -22990,7 +23177,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -23562,7 +23749,7 @@
      "einheit": "Stk",
      "ep": 111.48,
      "gp": 111.48,
-     "status": "angenommen",
+     "status": "abgeschlossen",
      "text": "Probenahme und Untersuchung auf Asbest (Gewerkecluster x7.0)",
      "bereich": "Wohnung",
      "gewerk": "Boden",
@@ -23673,7 +23860,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -23700,7 +23887,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -24298,7 +24485,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -24325,7 +24512,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -25246,7 +25433,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -25273,7 +25460,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -26007,7 +26194,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -26038,7 +26225,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -26772,7 +26959,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -26799,7 +26986,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -27346,7 +27533,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -27373,7 +27560,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -28005,7 +28192,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -28032,7 +28219,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -28426,7 +28613,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -28446,7 +28633,7 @@
    "offen_in_leo": [],
    "asbest_offen": false,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -29290,7 +29477,7 @@
      "einheit": "Stk",
      "ep": 111.48,
      "gp": 111.48,
-     "status": "angenommen",
+     "status": "abgeschlossen",
      "text": "Probenahme und Untersuchung auf Asbest (Gewerkecluster x7.0)",
      "bereich": "Wohnung",
      "gewerk": "Boden",
@@ -29299,7 +29486,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -29326,7 +29513,7 @@
    ],
    "asbest_offen": true,
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -29839,7 +30026,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null,
    "quelle": "termin"
   },
@@ -29862,7 +30049,7 @@
    "asbest_offen": true,
    "quelle": "positionen",
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -30758,7 +30945,7 @@
    "asbest_offen": true,
    "quelle": "termin",
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -31458,7 +31645,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null
   },
   "LWS-95097": {
@@ -31485,7 +31672,7 @@
    "asbest_offen": true,
    "quelle": "termin",
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -32338,7 +32525,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null
   },
   "LWS-95271": {
@@ -32365,7 +32552,7 @@
    "asbest_offen": true,
    "quelle": "termin",
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -32844,7 +33031,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null
   },
   "LWS-95319": {
@@ -32871,7 +33058,7 @@
    "asbest_offen": true,
    "quelle": "termin",
    "in_leo_active": true,
-   "last_seen": "2026-12-23T19:58:32.744713+00:00",
+   "last_seen": "2026-12-24T13:53:33.439187+00:00",
    "positionen": [
     {
      "nr": 1,
@@ -33520,7 +33707,7 @@
      "aktiv": true
     }
    ],
-   "positionen_at": "2026-12-23T13:49:30.914790+00:00",
+   "positionen_at": "2026-12-24T13:53:33.439187+00:00",
    "positionen_err": null
   }
  }
