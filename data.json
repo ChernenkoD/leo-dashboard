@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:48:02.783733+00:00",
+  "updatedAt": "2026-12-27T18:18:37.926608+00:00",
   "tasks": [
     {
       "type": "neuer Nachtrag (von GU)",
@@ -196,6 +196,62 @@
       "lws": "LWS-93969",
       "leg": "LEG-168289-0",
       "due": "28.12.2026"
+    },
+    {
+      "type": "neuer Mangelauftrag",
+      "address": "Athenstraße 24 26384 Wilhelmshaven",
+      "lws": "LWS-95453",
+      "leg": "LEG-171078-0",
+      "due": "29.12.2026"
+    },
+    {
+      "type": "neuer Mangelauftrag",
+      "address": "Am Kirchhof 1 26384 Wilhelmshaven",
+      "lws": "LWS-95338",
+      "leg": "LEG-171626-0",
+      "due": "29.12.2026"
+    },
+    {
+      "type": "neuer Mangelauftrag",
+      "address": "Athenstraße 24 26384 Wilhelmshaven",
+      "lws": "LWS-95317",
+      "leg": "LEG-170851-0",
+      "due": "29.12.2026"
+    },
+    {
+      "type": "neues Projekt",
+      "address": "Athenstraße 24 26384 Wilhelmshaven",
+      "lws": "LWS-95453",
+      "leg": "LEG-171078-0",
+      "due": "30.12.2026"
+    },
+    {
+      "type": "neues Projekt",
+      "address": "Am Kirchhof 1 26384 Wilhelmshaven",
+      "lws": "LWS-95338",
+      "leg": "LEG-171626-0",
+      "due": "30.12.2026"
+    },
+    {
+      "type": "neues Projekt",
+      "address": "Athenstraße 24 26384 Wilhelmshaven",
+      "lws": "LWS-95317",
+      "leg": "LEG-170851-0",
+      "due": "30.12.2026"
+    },
+    {
+      "type": "neues Projekt",
+      "address": "Arngaster Straße 25 26316 Varel",
+      "lws": "LWS-95170",
+      "leg": "LEG-171548-0",
+      "due": "30.12.2026"
+    },
+    {
+      "type": "neues Projekt",
+      "address": "Weidenstraße 28 26389 Wilhelmshaven",
+      "lws": "LWS-93640",
+      "leg": "LEG-165733-0",
+      "due": "30.12.2026"
     }
   ],
   "maengel": [
@@ -211,7 +267,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=Jk3%2Fe5hFbqHNBvKBrdFROm1jLzN5Q3dQWGpaNU5DRlhUbTh6SEsrL0NwZ3RnQkFtZnJlbzJYQjhxYUtYWkdtR1ZTZHcxVTZaWjF3S3ladkQ%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=ZR6kGg0W2HLUNNRbhnhyLHZ0MFpkVVhNc2hkd3pOcXk3SHpMQUNqdk9VQUQvZWlyOWUzZnVaWXpVM0FpZnc2RlBzQ0hiRUtEdVE3ZW1BWGg%3D",
       "positionen": [
         {
           "code": "06.08.01.0050",
@@ -247,7 +303,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=T7wg2epjlLer6UBnZHDWwVJMWGg3Sk8vOTZoamZwZkxJcFR0VUJWQktJa0FZWFFDUkJ1OEx4YmM0Ync3a3dCRFhseVBJZDRaWFlBbzBjdnU%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=WqPKFaTQkqN5UMNF%2FMA2zFo2R2JNeEQzMDNadE9NNDZxcE9CbXRFd3RQd2EvcVBLZVRqQkJFNGJWa3hQckRFNzhoUTU2eHJXSVRVTUppa20%3D",
       "positionen": [
         {
           "code": "06.01.02.0100",
@@ -274,7 +330,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=T9RIc7mbojbw7cpfg%2BMRBnpxYmJJSFZ4MEh4UDR3dFVxT0RiblVzWFN5U29Td3c0bkhjekxaRktHd3RNZ2p3L09ybFdtTGQreDVyblFlejk%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=c6U4pmadva4lE%2FNAC%2B8Sk0tJYXFQRkQzcmRqMWEwN0pWeWdVVnV5VG5iUHlnSGJLU3RYN2cvYUpvWEJHREUxS2RSVk04ZStwRS9lR0NWY2o%3D",
       "positionen": [
         {
           "code": "06.01.02.0100",
@@ -301,7 +357,7 @@
       "bauleiter": "Grzegorz Kawczynski",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=4q6zipe0T7kv0BtfVYup1G1qT09Id3JNcUIrZW5iRUFvQ3JwNXVtOGdUZjhNL1RlbjN0dzYyMVJIM2FacjBZMUxhcWJRZkFCYlFNbFl3Rzk%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=qHqWVuNfOrTksxbdxtlaAndtM3Mvb0lURG5EcGRqU0FpVzM3TStTUWJjSGIrN0QxaGhNQlJRRXVZamZNRHRPRjZiQTh0eDVGYStkeGF2c3o%3D",
       "positionen": [
         {
           "code": "06.03.02.0340",
@@ -328,7 +384,7 @@
       "bauleiter": "Andrea Frahm",
       "innendienst": "Bianca Herpertz",
       "anzahl": 4,
-      "leo_url": "https://leo-pro.de/index.php?q=dUC20H1gbuCjA6yyaqPQ0U9YN0sxc0I2cm9XSS9Qd2E1a3RVd0lEcDJOclN5MmtiR0g3R0hOaXJiQXF2THZWOEszaWc4a1VYVVZxYTFTUko%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=vDuqeNaualTwGdJy7NRFrUpaREpVY3ViQkFmTE1rVldKektLTDVaZ1lZKy9HZmhCbGgwdG5pbHhvbkt3bTVHcnF2ai9GOVZqUWxlWGRWeU0%3D",
       "positionen": [
         {
           "code": "06.04.01.0030",
@@ -382,7 +438,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=jEKtMa1Gn47KOgCbdPnHbE9YRlZxcy9ORWVHQUtxeGxRaFJMeE54aDk2aTdxZkdzVFFtWkRqL2RJVUJ5OHhxaDUyd0NvcHFGMWk2MjBZckY%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=rELug%2ByqWA9yrnE05QOTfnhjZUZUREgvWGh1MDhnMkkyT2dKM3JDek9sSXhiajMrTElxRnZBaHhFdGl3a1A4WjVGelZxRnFJR1lWd3o4SDk%3D",
       "positionen": [
         {
           "code": "06.08.01.0020",
@@ -409,7 +465,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=4ZoRegs0agUBss1WCO%2Bpp0NqRGljTFRiMzdkVW9ETXpuMHdjeGNEdU95bnFuTVIwdTlNS3k1U1VCbkcrSWJLTEVIMFpteXJTTjA1UkI3cTk%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=Eq3J42V6bFrh4bymQ9pmk3dDcGd4RVZ6U3BIM1pHaUYvQVovYlJrcE5lcFpLVjdiQnA4THBhNjNaS3ZnOXR3ekhyNndFQlNUU1VjangxTWU%3D",
       "positionen": [
         {
           "code": "06.03.03.0050",
@@ -436,7 +492,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=VpLQgIBENnXHtl6Wdt1%2BoUpuMWVPajI4aUhaaEZkMElIbzZzZTluYW44MEtrMUV3RTBZMkJZTWkwSnRYbFJVMU4zZVNsMkErL2RXZklmelY%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=2cBUeti9XjXpLfawYaz7Y2ZzZjA1T0hUVkg3L21HblpqV3VabXk2eEN6MFgralc1OWsyUmFIai9oem1NOWYxNVYyQkhhS1QwNVVOMTFTRnE%3D",
       "positionen": [
         {
           "code": "06.01.01.0510",
@@ -481,7 +537,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=mfN8TRxnQUrfPzs8G6lh5mpxS0ZGQmx1d3FQMVVaUWtjNDErYzU5ZW5BNDUzb254cVg4UzBTVmFEc282blh1UDBzbUUvZEgvWUkwWGpFdTY%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=ZEvST1GiQvhsm0c%2BCxZ7bHJzRU9YZWN3Q3hPeVBFZElQTXQ2dGlJMlJrWklkNFB4aDRWKytuVUJYYkl0eU5MRnlEQTMvTFFZZ200c3MzYk4%3D",
       "positionen": [
         {
           "code": "06.06.01.0120",
@@ -508,7 +564,7 @@
       "bauleiter": "Andreas Brunke",
       "innendienst": "Rüdiger Funk",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=vP9hWNrk%2BdOEFfo5ijEsPXJTQzVJNTJ3QXhqU2w5dTBBcktUWHA1dGdZM2R1bVNJUHplNnp6aEtiRmRoOFh5bG9kN3hVVnB3ZWZTZTFnM3U%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=TyZiNEdNxQyMLnrM9Hr9FnpUMGlOY0hsVmkwZmQyV01uUGd0NUlxcWIzTkZEOXdrUUN6a1ptY0pva2Evc3hWeUo1NHUwQnZyTnpCQy93dGg%3D",
       "positionen": [
         {
           "code": "06.08.02.0030",
@@ -544,7 +600,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=SjSt9Ud40PXk7lZ7Sle5XVFMbVQ1eWc5eEdGNU9jRHovbWUzNE0vZXVDRjl3dDFTYnRWQm1seG0reDliSjF1STlaV00xUmdnZGswaUttWXc%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=1VvEspXh7T2mB04gB6H62FRnbEFZK3NIM05NdGdha1lCMDV0bFZSZ3ltaklJRzRRMDR2ZW5FOEd4VkdHdUd2MC80alpmeWhRQ3ZNRE0vRkk%3D",
       "positionen": [
         {
           "code": "06.04.02.0060",
@@ -589,7 +645,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=IKFC%2FARxBekkURWGefd01mZsc3FsOFU0dzlFbVk1TUZpNWs1b2EwUkI2MGpNcndpS1pzaEZ4cHZ0aTVNblVwcEVxMTNmVzluNWhFT2hIa1A%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=E5HN%2FrzRGMMbFOdOSCjbPEZlY2UzNTczR0l3Um1FRW5YSEZ1M3NVN2IvZ2k1bk9RY0F1QnRiNDFIM2NRdzZGd253dEt0VXFpeTl2Mk5lRjM%3D",
       "positionen": [
         {
           "code": "06.03.03.0050",
@@ -652,7 +708,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=BRc0VM5kNiFumEBWTekgQjJwclAzK2YrUDNxMGhMa21zdUZTMzAxa3pZMUozRUVaNEpiVTdVTFI3QmlibGlDWVViOEVPQ28rY0NZSG1TU2I%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=M1G5i1TtncSmOXIVDbwZljkrT3lpVFU3T3lHRXJYR3JST3dINUJKbndTUFJhSnhmYmVUaU5LelJncUtkVmUzelVnbkRPaUJtcmRncTlyZlA%3D",
       "positionen": [
         {
           "code": "06.03.01.0610",
@@ -679,7 +735,7 @@
       "bauleiter": "Frank Schmidtmann",
       "innendienst": "Rüdiger Funk",
       "anzahl": 5,
-      "leo_url": "https://leo-pro.de/index.php?q=iLJHzo%2FDKhrPztH4hK45FndrTHAxMjE3MDVWM0crQllOb2lzQzlGTkNVcmwrOFIxQU9QS0hNRkFNME9xWGNCNGJDcStFZVdzYndkdS9mTUQ%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=eUP%2FHB8zJgwZ0PoHhUzKJGtTdnJzMkVFYkxJS1o2WHdmMUE4ZWc5eDRWU1I1QzBETGFpNm0zNWYzUDBPcHlmbCtoZEFLeG5DUml2YmF6Z3A%3D",
       "positionen": [
         {
           "code": "06.07.05.0360",
@@ -742,7 +798,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=rUk%2FjKuQ9cYm064gnf74XDFzN1N2Sk1VNlJFOVJTaUFFU0hTRGp6bmFsT0NDVVBqKy9wbUZLZ2lYSHo2anU4RSsrL201SDY3NjhxMmtzNEU%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=tq%2FZnhVTkEM3q02Ig71KdHBmd3F2eTBHU0dueHBYK1ZhcEZmbkZDNWkwRU5TSU05cTRrL0lMZTFqRXppUHh1NWk2RHVTMUg3ZHU0bnQ0Y3c%3D",
       "positionen": [
         {
           "code": "06.01.01.0316",
@@ -769,7 +825,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=0Dg%2FeWZgdZKA53ei69aUeVRjNmtDcGdjUkpUc29wWjhjeTZWcWhlM1plWi9CbmNBaUl3V0VMdCtmUHBpZlJRVlhBSmVEOVIrb3p5TkcrNjk%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=nSUxmnzaaWO6lRkW3Di%2FslA0V2w0a3VnYmJtYUR3Wnl3VmtWcVVmV2Y5RUpZM0U3dEg5MGhPNzFubU5DK1l4eVlsaGxNQU9FYm9ySUNQa3I%3D",
       "positionen": [
         {
           "code": "06.02.01.0050",
@@ -796,7 +852,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 7,
-      "leo_url": "https://leo-pro.de/index.php?q=hJ6UwKXfD4TGHCNv4HNwWXNkZmRIUTBVblF3eFA0c2ZJbmhWMjE4Rmg2eHZzN3ozaW1vdDdKem1QZXlrOC9rQVVIbTFtM2lJR2ZmL294Mlg%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=V2mXk7Zo2Q3wyB6U56wmHkdKNFJ2OW8vNnY3L0tjcCtMTkN5ZUltVlFkYS9IUi90NG1XdEpLWUZvUzR1NXFNckdTV1NPRWU4b2NXN2VLYk4%3D",
       "positionen": [
         {
           "code": "06.08.01.0020",
@@ -877,7 +933,7 @@
       "bauleiter": "Andrea Frahm",
       "innendienst": "Bianca Herpertz",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=7waAMQEreUV3JnPAhX4gHUdQblJnUktJWDcrcVVVcUlmWFUwek81SXF4VWNaS294dnNRTWZ6Ukk2Q3J4NnpDbEZTUnlvR0VyaFk3S3UxM1U%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=V7xrqq0KVTDxIVSVby1Xl3VUejlmK0NySTRUTnA1U2FiSzQ4WFkxZ2ZkQWlUMnE1RzVDenRSNjUrOERtbW9paGJJODUvSmdoV2pXa21WRGY%3D",
       "positionen": [
         {
           "code": "06.06.01.0140",
@@ -904,7 +960,7 @@
       "bauleiter": "Reinhard Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 16,
-      "leo_url": "https://leo-pro.de/index.php?q=1h799hDxpu6O01RXqeGkcERSRlQ0NU1QdXRJbjFoMDBFbDZpN0I3ZTh3RjlZTCtwVnhlZUN6cGRYWFpUVElkemJJUUFUYTB2MHBMaGxvREg%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=Gv7XEasCOgytqwTQjOmA00dzblNCTUdIdUlwdmlFaXJiODlsMm9BR1owRU51NkVaenU0akxWd2JubnNyUVJ1bWNHd2p0MExESGtLNTZOdmg%3D",
       "positionen": [
         {
           "code": "06.01.01.0190",
@@ -1066,7 +1122,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=ManZ50ZcAPfcs0NRGKXKJGtFdFQvUzVibWlKazV2ZDZiRWlkdnIxT0ZtbFA4SmNobkd4ZTBRK1haTjUveGV2a2IyZW9VVWtYTE9RLzZTazQ%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=%2B8zOhKJuVx2xbL%2B58oIMe3RWRDZxTXBWbnFId2tOcklNeGNQSzNuQ1dXVEdBb2hYdkZXd09BRUQ5aGFNc2Y0M2V5bTRoc3hXZzdtWjV5MnE%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1111,7 +1167,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=j%2FK5TSNwwTxnjnNAC7TaZGJra3MxVUhIM3pYbWhCSjREdk9JNWxGYlIzYk5VQktOVVBhSGRwR3RKVDhkQWRqN2hjdUxuWSs0NENPZEdkNnM%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=J8J5pVSG65lMYo6ApzeiujBUZDZpdXNTb1REQkk4RG8yMWJDZFRGQjB3L0o5c1BOMHErY0RiVGJXaEE5eGVhVjZ1WmVkeHBCWGFRMjV6di8%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1156,7 +1212,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=s4lnBWb3gkwwpcaAOqquVlRaazZjTTZscXA5ZHlWQlo0b21Dc2JnSDIwS00rVUQwNEpMd1RZU3Q4QmJka1NqVFgwdFZLOGl3N0hJQTVRV2s%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=6xRBamafslZNpnWJqqBvYlJaS3VpWVhpa1hEV1g3SkQ3cmg2Qnh0QVZRZnBIMmdqVnB1dmdyUVpLVXM1ek91RVIxTG5pRlRPUHFqR2NHVUo%3D",
       "positionen": [
         {
           "code": "06.04.01.0080",
@@ -1192,7 +1248,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=2sUAKY7%2Blizirjlvec3NellZU3hWWWpCKzNGbWRVSVdjaUpvUEttcUREbUdVYVJydG9kTStuZEhGaXl1MVVtVURXL2F2eHBvYUhHaEVUTUM%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=BggdYi%2F7ZMG3zE3F0o6fu0Z2K0RjSTRIblh2VVFFMjN6REtzWUtERW9teVBEcllWQ3kxcVY4T2JRWjVXbk9SUGJNdEIxY2dOazVpOG9kQ0g%3D",
       "positionen": [
         {
           "code": "06.01.01.0020",
@@ -1237,7 +1293,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=VXvD%2FriG5QYyhfI70LosZEpZc29lTmRsbXJMU1h1MllsaDZYcVJYT2xTWVZzOEZlSHc0YVBqeUxYdE1CK2E5cTJTZytzZSs2NVdQZjhXTVY%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=O5Y2bhX%2B1PcCvUzRvZ%2B%2BY3lkbjdvZjJuczJ4WXF3MndVaW5yVWV2R2dUY0xqZHdTamI5MDFhZW8rcGw0M0t0UTZkRld4WnJJd3pmTVIxM2o%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1282,7 +1338,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 6,
-      "leo_url": "https://leo-pro.de/index.php?q=A4RKvXokOPK5MLdgoh69zGJQSFhwWlZxU3ZuNWFYdW5aYVFzZ1BGNFlnQit6amlCeXJrSDZJRjVGMmNIUitpNkQxckdqVStFNXViMGVFak4%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=ghYvIREXMWGbumOpu%2BYSgTl4aHczaTFnY2VFQjIxbjVHbXhoSWVXcFluamRUb0lYcER3WGQzamJlbEhiOHRRd2VHdU9UbGl4N1c5V3kwWm4%3D",
       "positionen": [
         {
           "code": "06.08.02.0310",
@@ -1354,7 +1410,7 @@
       "bauleiter": "Andreas Brunke",
       "innendienst": "Rüdiger Funk",
       "anzahl": 4,
-      "leo_url": "https://leo-pro.de/index.php?q=Yw6PX7WgezCHQy8ZFAx%2F4Gp5Y3RlcmlOcEw0Y1RSRTNqRzdjd0VvNHF4bUFqbGhkcE5Ca1N2YnhnMHFNT0Q4OVJRK1MwK1BuMUNKN2hBaTE%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=o4%2F%2BwsDK%2Fko0GsBVAtNFuThRTVJNMnpRbXErNzlUdjBBWmI3Z3ZkTTVpMVVzanN4YU1meGt5ZlBPWVl3T0RBTlp4bVcycXdVeHNZcU9VLzI%3D",
       "positionen": [
         {
           "code": "06.03.03.0100",
@@ -1408,7 +1464,7 @@
       "bauleiter": "Yannick Gallas",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=mzHzzZwmTaruOy%2Fm0k5cSDc5eUsxRVVCcThLRkxycnFHa0hzSUVvTXRsaVU3Tmo3bUdCK2d5cWhvMkNyaHpUTXlUeUpkZkFjWVpuY0MyQWI%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=juhdHbDBDmaRXGpkOn6r%2FXMzT3NacmpnblIxWEF2RnRncEd2ajg4YVRDbEhWMzFsd3l2WHJCMWYrSzAvYUE5aUEvNTRyV0xSNFZxcDVYS2Y%3D",
       "positionen": [
         {
           "code": "06.06.01.0070",
@@ -1453,7 +1509,7 @@
       "bauleiter": "Andre Sudholz",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=EluEjfJ0ixHY1LAvNqhG2WRpSkQwUCtUdTl0YjZMVHc4aFB5TDdMZXBuQytIWkRocnN1R0NZSkwrTW95cVFPQXBCV3FnNVlXTHkySnRNNlQ%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=ElY%2BQ3WnqqLbBh7hSlAgHzYvbGZNZ2k1U3VtLzF0ZXl3d1REQmdCK3UrY0k0QTJkRGROSTR1ckZGZEdhbVJRbzVwVTN4VGJCNU1Zamd4MzE%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1498,7 +1554,7 @@
       "bauleiter": "Andre Sudholz",
       "innendienst": "Bianca Herpertz",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=rYrr5DySk0OWmYFSoHC35TFkcERXN1BIaUd5QlBjV0NaOTlTcVV3OFlLV21BeElHbithSXkwSXBoWXlXZDF4eWQxUXpiOERURDNUZUhGRjc%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=a%2BfWszemEbe7Pev33vhRf0U1Q2Y0bzUxMmhWRktrWm9tTWt3VUhhTE1EcTdLWEdGUzdoV1BlVnZFMVdGV0FXOThoOFY4UjJGQzhHY3NUb3o%3D",
       "positionen": [
         {
           "code": "06.04.01.0080",
@@ -1532,51 +1588,6 @@
       "mangel_status": "offen"
     },
     {
-      "id": "M-LWS-93978-1",
-      "status": "offen",
-      "address": "Europaring 28, 26389 Wilhelmshaven",
-      "lage": null,
-      "leg": "LEG-168475-0",
-      "fortschritt": 0,
-      "ausfuehrungsbeginn": "07.12.2026",
-      "fertigstellung": "11.01.2027",
-      "bauleiter": "Nizama Hallix",
-      "innendienst": "Bianca Herpertz",
-      "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=vI54JCzHe78XiaTc%2FJ2JCTF6UnBHQWRGejRwT21SMStRSUJJTXNVVGNUUG5zWnBTVlRxT25LNWZLT2lIakpOY3NCR3RYRWVPOTkwaUtwaEo%3D",
-      "positionen": [
-        {
-          "code": "06.01.01.0015",
-          "gewerk": "Sanitär (i)",
-          "status": "angenommen",
-          "leistung": "Baderneuerung, m. Badewanne u. Zuleit, ohne WC (französ. Bad), (Gewerkecluster x1.0)",
-          "bereich": "Bad",
-          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
-          "menge": "Stk 1,00"
-        },
-        {
-          "code": "06.04.01.0030",
-          "gewerk": "Fliesen (i)",
-          "status": "angenommen",
-          "leistung": "Bad bis 5 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.0)",
-          "bereich": "Bad",
-          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
-          "menge": "psch 1,00"
-        },
-        {
-          "code": "06.04.02.0030",
-          "gewerk": "Fliesen (i)",
-          "status": "angenommen",
-          "leistung": "Bad bis 5 m2 - Wandfliesen H ca 1,5m / Nassbereich 2,1m (Gewerkecluster x4.1)",
-          "bereich": "Bad",
-          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
-          "menge": "psch 1,00"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "mangel_status": "offen"
-    },
-    {
       "id": "M-LWS-93980-1",
       "status": "offen",
       "address": "Arngaster Straße 19, 26316 Varel",
@@ -1588,7 +1599,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=ghFn7P2Vjsaceu6%2FhL5oTko1a1E4TWhzdjdvMTIrckNOdlBMWEpsYWdmVUdGVkduczZiSHJROU5YdUhKejlGRGtVNHYwYXkydy80UWJ0eHo%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=ngLDKswabInkg8XA8KyEtmFIUllIMFk0SVI2K0xzQjErUklaM3FRakx5R09zS2ZRL3hGNEsyb1VwNWRDKzVhbkRHNVNwYk1BL1luRVVpeGw%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1633,7 +1644,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 4,
-      "leo_url": "https://leo-pro.de/index.php?q=zuY6wN2tO%2F%2BSWNz92rvV10lQMG9jc05wekovREdxWm1tVmVsTUt3M09ETDQ2S3FvZXBvNUdvQXU0REpwNDJLZlVWMDQ4UVc3UlRJaktkRks%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=zdPF1kctSfmbTRijIdBBlTcwanZ1MlptQ2dlRDJGQ0xPNG1FdWpBMDlPQ1RCdXJ4cG10Rk1JSitPMzY4MlBlSWVYRmtqVVVzR0JEWUFkWkk%3D",
       "positionen": [
         {
           "code": "06.01.01.0090",
@@ -1687,7 +1698,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=b3bZS702OkMd8pY63rpfKUpDaDJtdFdKdGg0MTM0TVBvK1AzM212WnVMNC9HWHN4ekJqOFg1Wlhxbk1GaUNhNjU0OWJGSzVKVXpqM3ByUDE%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=R1rslbutxhlOcctC4U3K3kZhWlFOQmZYeE1iaHdWVGhiUVAwZVpJMGdoUk00dzdrV2hpZVdFdHlZWXR1MXNRUldYc2tQYWY0NGZvQ2Z1M3I%3D",
       "positionen": [
         {
           "code": "06.02.01.0035",
@@ -1723,7 +1734,7 @@
       "bauleiter": "Andre Sudholz",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=xGtSRJ%2FIwmeXQTC%2F%2BWeKZUlYRFpWRmkvSGUrTUhpc1VETFBIZk5Lb1M3anJDVW9HMkk4alB1UWxXeDZ1bXd2TVROSUxYMktKT29qV1JPRTg%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=LXfUVvmWlkTjs7OYdrPWd1ppZDJOTlBFejR0NWdiaUJ4UzV1Wkd2dWozS28yeVNJV2hGQjNzSHdWblVQcEhUcWM4dEtKVVlzSFZSZVVVNlQ%3D",
       "positionen": [
         {
           "code": "06.01.01.0020",
@@ -1768,7 +1779,7 @@
       "bauleiter": "Andre Sudholz",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=Rv7sxRnCcu1Kn0rh6OtuGS9RUFB3V0hDRnc3NTFzZ1l4U2J3QStaTjFRbmJkZER1ZHhDdUpCL3VXUVRWc0h6b1ptSnlKaUx1NCtIZEVzMnU%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=TxHTo0cAVue0BcnjNcXKFDc5LzhxbWxtWFlaSkdGWEx6Q3VzQlFiSVNya1dReGpBam4rUFdHQXBrSlZaNUFmS3JQNUZacG5JV3pkZHhMcHo%3D",
       "positionen": [
         {
           "code": "06.01.01.0010",
@@ -1813,7 +1824,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 2,
-      "leo_url": "https://leo-pro.de/index.php?q=2NHQ2XDiVADSuadTF8gRDlBPUlhTeVFsb0dBR0xuV1U0Rnk2bXQzQWppUlM4akt6WktnSWxsVDNrOGFHVUtIbEtUUUZXSUtKR0E4NkxidVk%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=hUScalrcFEa9m4ElEOhhuWdzd3Vudnh3aDczMDZRcVBNUjE5V3hvNGtiZVdmOTNsTWlqVWwrbDRzNjBUUEMxdXNsdTV0YXA4UElTSk40REk%3D",
       "positionen": [
         {
           "code": "06.08.02.0310",
@@ -1849,7 +1860,7 @@
       "bauleiter": "Nizama Hallix",
       "innendienst": "Bianca Herpertz",
       "anzahl": 3,
-      "leo_url": "https://leo-pro.de/index.php?q=xxhb5X7D2oL8jCbTSJJdzEduekp4YlhWYytaT1ZFSWhydGpraElpb20vQUdvc3pHS0Z0MVltWklZaUxtSzd4aFE4WVpZZ1IzSnN2Nk1wTU0%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=a4SvjnCQTuMhtlED9P7reS9NMThoakdNSlQ4b2xUVDA3S21jL0xLemVGaStnbDdySVBGQWloWU5PRzFNV0xkNVFZdHNzbjNEQ1hBRFYvZjc%3D",
       "positionen": [
         {
           "code": "06.01.01.0020",
@@ -1894,7 +1905,7 @@
       "bauleiter": "Roman Bartsch",
       "innendienst": "Rüdiger Funk",
       "anzahl": 1,
-      "leo_url": "https://leo-pro.de/index.php?q=1uGQmBZTjOloOKRiZ1x9GVJ6cHdsRjFvRWp6NHNqcktNTG9YNU1WbGhLZ2ZUN240YXJVT1pRWEljOTBEVWcycmtzL1Q5K2J0N2NFRXRSZGE%3D",
+      "leo_url": "https://leo-pro.de/index.php?q=BYs13ei%2FMLbvprMR9we92WN1UENyWHRmS3h6S3REei81b2pQRUw5djBUaEtuQ1hFZkFVYXYwUEdKTzZJMWJNRDFkK0lSYjdQNXlXVGNBV1E%3D",
       "positionen": [
         {
           "code": "06.99.99.0001",
@@ -1907,6 +1918,141 @@
         }
       ],
       "first_seen": "2026-12-22",
+      "mangel_status": "offen"
+    },
+    {
+      "id": "M-LWS-95317-1",
+      "status": "offen",
+      "address": "Athenstraße 24, 26384 Wilhelmshaven",
+      "lage": null,
+      "leg": "LEG-170851-0",
+      "fortschritt": 0,
+      "ausfuehrungsbeginn": "02.03.2027",
+      "fertigstellung": "12.03.2027",
+      "bauleiter": "Nizama Hallix",
+      "innendienst": "Bianca Herpertz",
+      "anzahl": 3,
+      "leo_url": "https://leo-pro.de/index.php?q=X5SCYu5SspC%2Bt0TwjJE06mRNak1kT1VTOHIybUhjUXltQ2JFM3dGYWJiRGswSlhoV1pRTXRmSXIvR3d4YVpja0RFS2xyQzlHdDgrbUMxSlc%3D",
+      "positionen": [
+        {
+          "code": "06.01.01.0010",
+          "gewerk": "Sanitär (i)",
+          "status": "angenommen",
+          "leistung": "Baderneuerung, m. Badewanne, Stand-WC u. Zuleit. (Gewerkecluster x1.0)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "Stk 1,00"
+        },
+        {
+          "code": "06.04.01.0030",
+          "gewerk": "Fliesen (i)",
+          "status": "angenommen",
+          "leistung": "Bad bis 5 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.0)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "psch 1,00"
+        },
+        {
+          "code": "06.04.02.0030",
+          "gewerk": "Fliesen (i)",
+          "status": "angenommen",
+          "leistung": "Bad bis 5 m2 - Wandfliesen H ca 1,5m / Nassbereich 2,1m (Gewerkecluster x4.1)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "psch 1,00"
+        }
+      ],
+      "first_seen": "2026-12-27",
+      "mangel_status": "offen"
+    },
+    {
+      "id": "M-LWS-95338-1",
+      "status": "offen",
+      "address": "Am Kirchhof 1, 26384 Wilhelmshaven",
+      "lage": null,
+      "leg": "LEG-171626-0",
+      "fortschritt": 0,
+      "ausfuehrungsbeginn": "01.03.2027",
+      "fertigstellung": "12.03.2027",
+      "bauleiter": "Nizama Hallix",
+      "innendienst": "Bianca Herpertz",
+      "anzahl": 3,
+      "leo_url": "https://leo-pro.de/index.php?q=%2FAVytORRBC07WTMn84r2Q2JlWERJOFAzYTFmKzNXeFNjNDlvZ2NYZXp3K1dkRGtFemVWTFRXUHFTYTFaOStMSk9IQmJiK3U2WXIxUVRmSkQ%3D",
+      "positionen": [
+        {
+          "code": "06.01.01.0020",
+          "gewerk": "Sanitär (i)",
+          "status": "angenommen",
+          "leistung": "Baderneuerung m. Dusche, Stand-WC u. Zuleit. (Gewerkecluster x1.0)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "Stk 1,00"
+        },
+        {
+          "code": "06.04.01.0020",
+          "gewerk": "Fliesen (i)",
+          "status": "angenommen",
+          "leistung": "Bad bis 4 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.0)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "psch 1,00"
+        },
+        {
+          "code": "06.04.02.0020",
+          "gewerk": "Fliesen (i)",
+          "status": "angenommen",
+          "leistung": "Bad bis 4 m2 - Wandfliesen H ca 1,5m / Nassbereich 2,1m (Gewerkecluster x4.1)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "psch 1,00"
+        }
+      ],
+      "first_seen": "2026-12-27",
+      "mangel_status": "offen"
+    },
+    {
+      "id": "M-LWS-95453-1",
+      "status": "offen",
+      "address": "Athenstraße 24, 26384 Wilhelmshaven",
+      "lage": null,
+      "leg": "LEG-171078-0",
+      "fortschritt": 0,
+      "ausfuehrungsbeginn": "25.01.2027",
+      "fertigstellung": "05.02.2027",
+      "bauleiter": "Nizama Hallix",
+      "innendienst": "Bianca Herpertz",
+      "anzahl": 3,
+      "leo_url": "https://leo-pro.de/index.php?q=7t34yHLJwSDtv3%2BDgEs27mRweis2a2UrR09uOE9WUFRiWlVnTzhYMTNZVjIyMHdRdzZZaWx4MXg4NzlXOFo5bjExM2FrTmRRazF6amNiVlE%3D",
+      "positionen": [
+        {
+          "code": "06.01.01.0010",
+          "gewerk": "Sanitär (i)",
+          "status": "angenommen",
+          "leistung": "Baderneuerung, m. Badewanne, Stand-WC u. Zuleit. (Gewerkecluster x1.0)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "Stk 1,00"
+        },
+        {
+          "code": "06.04.01.0030",
+          "gewerk": "Fliesen (i)",
+          "status": "angenommen",
+          "leistung": "Bad bis 5 m2 - Bodenfliesen / Dünnbett (Gewerkecluster x4.0)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "psch 1,00"
+        },
+        {
+          "code": "06.04.02.0030",
+          "gewerk": "Fliesen (i)",
+          "status": "angenommen",
+          "leistung": "Bad bis 5 m2 - Wandfliesen H ca 1,5m / Nassbereich 2,1m (Gewerkecluster x4.1)",
+          "bereich": "Bad",
+          "mangel_beschreibung": "Mangelbeschreibung: Hinweis / Vorläufige Mangelanzeige Dieser Eintrag dient ausschließlich der vorläufigen Dokumentation und als Platzhalter bis zur Prüfung und Abnahme durch die zuständige Bauleitung. Der aufgeführte Sachverhalt wird im Rahmen der Abnahme durch die Bauleitung bewertet. Sofern der Sachverhalt bei der Abnahme als ordnungsgemäß bzw. mängelfrei bestätigt wird, wird dieser Eintrag entfernt und gilt damit als erledigt.",
+          "menge": "psch 1,00"
+        }
+      ],
+      "first_seen": "2026-12-27",
       "mangel_status": "offen"
     }
   ],
@@ -122958,7 +123104,7 @@
       "baustopp_start": null,
       "baustopp_ende": null,
       "leo_url": "https://leo-pro.de/index.php?q=ksBa328t3rvEywHlmNVVIU5wRjNjd0NRNkRHYUJCak42S3pqdWtQOVhuVHh4ZnpoQUhabjlPRFZJQzNDbjNIcWdhdEdLR056bUlPbTc4MXY%3D",
-      "has_mangel": true,
+      "has_mangel": false,
       "archiv_mangel_count": 0,
       "is_ghost": false,
       "abgerechnet": 0.0,
@@ -126209,7 +126355,18 @@
     "LWS-93550": 1,
     "LWS-90858": 2
   },
-  "pending_maengel": [],
+  "pending_maengel": [
+    {
+      "lws": "LWS-95338",
+      "leg": "LEG-171626-0",
+      "due": "29.12.2026"
+    },
+    {
+      "lws": "LWS-95317",
+      "leg": "LEG-170851-0",
+      "due": "29.12.2026"
+    }
+  ],
   "nachtraege": [
     {
       "lws": "LWS-84862",
@@ -127294,14 +127451,14 @@
   ],
   "position_kpi": {
     "angenommen": 3564,
-    "nicht angenommen": 39,
+    "nicht angenommen": 182,
     "neuer Nachtrag": 12,
     "abgeschlossen": 57,
     "Annahme überfällig": 39,
     "Fertigstellung überfällig": 45,
     "fehlende Dokumente": 1,
     "abgelehnt": 4,
-    "nicht durchführbar": 315
+    "nicht durchführbar": 311
   },
   "handover": {
     "LWS-81223": {
