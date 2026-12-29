@@ -92,7 +92,7 @@ def kurztext_url(context, page, leo_url, raw):
     return None
 
 
-RE_AUFTRAG = re.compile(r"Auftrag:\s*([A-ZÄÖÜ]{2,5}-\d+)")
+RE_AUFTRAG = re.compile(r"(?m)^\s*(?:Projekt\s+|Auftrag:\s*)([A-ZÄÖÜ]{2,5}-\d+)")
 
 
 def fetch_positionen(context, page, leo_url, raw, lws):
