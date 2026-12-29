@@ -31,7 +31,7 @@ DATA_FILE = "../data.json"
 OUT_FILE = "../asbest.json"
 SCAN_FILE = "../positionen_scan.json"   # Positionen aller übrigen aktiven Projekte (Cache)
 SCAN_MAX_AGE = timedelta(days=3)
-SCAN_MAX_NEW = 70                       # je Lauf höchstens so viele PDFs nachladen
+SCAN_MAX_NEW = 200                      # je Lauf höchstens so viele PDFs nachladen
 ASB_KAT = {"Probenahme", "Asbest Boden (Floor-Flex + Kleber)", "Spachtelmasse / Kleber", "Asbest sonstiges"}
 OPEN_ST = {"angenommen", "beauftragt", "offen", "neu", "Nachtrag", "in Prüfung", None}
 
@@ -92,7 +92,23 @@ def kurztext_url(context, page, leo_url, raw):
     return None
 
 
-def fetch_positionen(context, page, leo_url, raw):
+RE_AUFTRAG = re.compile(r"Auftrag:\s*([A-ZÄÖÜ]{2,5}-\d+)")
+
+
+def fetch_positionen(context, page, leo_url, raw, lws):
+    """PDF laden und prüfen, dass es wirklich zu diesem Auftrag gehört (LEO vertauscht sie gelegentlich)."""
+    err = None
+    for versuch in range(2):
+        if versuch:
+            raw = context.request.get(leo_url, timeout=20000).text()
+        pos, err = _fetch_positionen(context, page, leo_url, raw, lws)
+        if pos is not None:
+            return pos, None
+    print(f"  {lws}: {err}", file=sys.stderr)
+    return None, err
+
+
+def _fetch_positionen(context, page, leo_url, raw, lws):
     url = kurztext_url(context, page, leo_url, raw)
     if not url:
         return None, "kein PDF-Link"
@@ -108,6 +124,11 @@ def fetch_positionen(context, page, leo_url, raw):
                               text=True, timeout=60).stdout
     finally:
         os.unlink(tmp)
+    m = RE_AUFTRAG.search(text)
+    if not m:
+        return None, "Auftragsnummer im PDF nicht gefunden"
+    if m.group(1) != lws:
+        return None, f"PDF gehört zu {m.group(1)}"
     res = kurztext_parser.parse(text)
     keep = ("nr", "code", "freitext", "firma", "menge", "einheit", "ep", "gp", "status",
             "text", "bereich", "gewerk", "kategorie", "unser", "aktiv")
@@ -178,14 +199,14 @@ def main():
                 sc = scan.get(lws) or {}
                 fresh = False
                 try:
-                    fresh = datetime.fromisoformat(sc.get("at", "")) > datetime.now(timezone.utc) - SCAN_MAX_AGE
+                    fresh = bool(sc.get("geprueft")) and datetime.fromisoformat(sc.get("at", "")) > datetime.now(timezone.utc) - SCAN_MAX_AGE
                 except Exception:
                     pass
                 if not fresh and n_scan < SCAN_MAX_NEW:
                     try:
-                        pos, err = fetch_positionen(context, page, pr["leo_url"], raw)
+                        pos, err = fetch_positionen(context, page, pr["leo_url"], raw, lws)
                         if pos is not None:
-                            sc = {"at": stamp, "pos": pos}
+                            sc = {"at": stamp, "pos": pos, "geprueft": True}
                             scan[lws] = sc
                         n_scan += 1
                     except Exception as e:
@@ -230,18 +251,19 @@ def main():
             # Positionen mit Preisen — höchstens einmal pro ~20 h je Objekt
             last = it.get("positionen_at")
             stale = True
-            if last and not any(p.get("status") is None for p in it.get("positionen") or []):
+            if last and it.get("positionen_geprueft") and not any(p.get("status") is None for p in it.get("positionen") or []):
                 try:
                     stale = datetime.fromisoformat(last) < datetime.now(timezone.utc) - POS_MAX_AGE
                 except Exception:
                     stale = True
             if stale:
                 try:
-                    pos, err = fetch_positionen(context, page, pr["leo_url"], raw)
+                    pos, err = fetch_positionen(context, page, pr["leo_url"], raw, lws)
                     if pos is not None:
                         it["positionen"] = pos
                         it["positionen_at"] = stamp
                         it["positionen_err"] = None
+                        it["positionen_geprueft"] = True
                         n_pos += 1
                     else:
                         it["positionen_err"] = err
