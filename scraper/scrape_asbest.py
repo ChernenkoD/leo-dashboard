@@ -31,7 +31,7 @@ DATA_FILE = "../data.json"
 OUT_FILE = "../asbest.json"
 SCAN_FILE = "../positionen_scan.json"   # Positionen aller übrigen aktiven Projekte (Cache)
 SCAN_MAX_AGE = timedelta(days=3)
-SCAN_MAX_NEW = 200                      # je Lauf höchstens so viele PDFs nachladen
+SCAN_MAX_NEW = 70                       # je Lauf höchstens so viele PDFs nachladen
 ASB_KAT = {"Probenahme", "Asbest Boden (Floor-Flex + Kleber)", "Spachtelmasse / Kleber", "Asbest sonstiges"}
 OPEN_ST = {"angenommen", "beauftragt", "offen", "neu", "Nachtrag", "in Prüfung", None}
 
